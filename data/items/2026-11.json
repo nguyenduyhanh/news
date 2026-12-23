@@ -1,0 +1,383 @@
+[
+  {
+    "id": "e093bb0035b6",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "source": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "sourceTier": "official",
+    "publishedAt": "2026-11-30T22:15:02.000Z",
+    "fetchedAt": "2026-12-23T10:58:35.659Z",
+    "excerpt": "",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [
+      "lap-trinh"
+    ],
+    "companies": [],
+    "topics": [
+      "cong-cu-dev"
+    ],
+    "clusterId": "e093bb0035b6"
+  },
+  {
+    "id": "7d9b2122caf5",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "source": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "sourceTier": "official",
+    "publishedAt": "2026-11-30T15:10:01.000Z",
+    "fetchedAt": "2026-12-23T10:58:35.659Z",
+    "excerpt": "",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "7d9b2122caf5"
+  },
+  {
+    "id": "3032eb2f1af8",
+    "title": "Edge AI in wonderland",
+    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "source": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "sourceTier": "official",
+    "publishedAt": "2026-11-30T11:16:32.000Z",
+    "fetchedAt": "2026-12-23T10:58:35.659Z",
+    "excerpt": "",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "3032eb2f1af8"
+  },
+  {
+    "id": "56ed04547c65",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "source": "openai-news",
+    "sourceName": "OpenAI News",
+    "sourceTier": "official",
+    "publishedAt": "2026-11-30T08:00:00.000Z",
+    "fetchedAt": "2026-12-23T10:58:35.659Z",
+    "excerpt": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "openai"
+    ],
+    "topics": [],
+    "clusterId": "56ed04547c65"
+  },
+  {
+    "id": "42e75c4eeacc",
+    "title": "People must remain in control of the future",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "source": "openai-news",
+    "sourceName": "OpenAI News",
+    "sourceTier": "official",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T10:58:35.659Z",
+    "excerpt": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "openai"
+    ],
+    "topics": [
+      "chinh-sach"
+    ],
+    "clusterId": "42e75c4eeacc"
+  },
+  {
+    "id": "e1c113cf7eac",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "source": "openai-news",
+    "sourceName": "OpenAI News",
+    "sourceTier": "official",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T10:58:35.659Z",
+    "excerpt": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "openai"
+    ],
+    "topics": [],
+    "clusterId": "e1c113cf7eac"
+  },
+  {
+    "id": "8e49ed977203",
+    "title": "Evaluating agents entirely on the Hub",
+    "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+    "source": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "sourceTier": "official",
+    "publishedAt": "2026-11-28T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T10:58:35.659Z",
+    "excerpt": "",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "8e49ed977203"
+  },
+  {
+    "id": "2d7f8b4f8454",
+    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+    "url": "https://huggingface.co/blog/video-trainium3",
+    "source": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "sourceTier": "official",
+    "publishedAt": "2026-11-27T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T10:58:35.659Z",
+    "excerpt": "",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "2d7f8b4f8454"
+  },
+  {
+    "id": "02a088434703",
+    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+    "source": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "sourceTier": "official",
+    "publishedAt": "2026-11-26T11:37:17.000Z",
+    "fetchedAt": "2026-12-23T10:58:35.659Z",
+    "excerpt": "",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "meta"
+    ],
+    "topics": [
+      "model-moi",
+      "nghien-cuu"
+    ],
+    "clusterId": "02a088434703"
+  },
+  {
+    "id": "c01600d41603",
+    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+    "url": "https://huggingface.co/blog/training-swarms",
+    "source": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "sourceTier": "official",
+    "publishedAt": "2026-11-26T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T10:58:35.659Z",
+    "excerpt": "",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "c01600d41603"
+  },
+  {
+    "id": "d8d6777ecf09",
+    "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+    "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+    "source": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "sourceTier": "official",
+    "publishedAt": "2026-11-25T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T10:58:35.659Z",
+    "excerpt": "",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "d8d6777ecf09"
+  },
+  {
+    "id": "f14a6f6dfd19",
+    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+    "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "source": "google-deepmind",
+    "sourceName": "Google DeepMind",
+    "sourceTier": "official",
+    "publishedAt": "2026-11-24T13:07:53.000Z",
+    "fetchedAt": "2026-12-23T10:58:35.659Z",
+    "excerpt": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "google"
+    ],
+    "topics": [],
+    "clusterId": "f14a6f6dfd19"
+  },
+  {
+    "id": "3c6728c1bfd1",
+    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "source": "openai-news",
+    "sourceName": "OpenAI News",
+    "sourceTier": "official",
+    "publishedAt": "2026-11-24T13:00:00.000Z",
+    "fetchedAt": "2026-12-23T10:58:35.659Z",
+    "excerpt": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "openai"
+    ],
+    "topics": [],
+    "clusterId": "3c6728c1bfd1"
+  },
+  {
+    "id": "f3aa9260f109",
+    "title": "Searching for distant planets with Astra",
+    "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+    "source": "openai-news",
+    "sourceName": "OpenAI News",
+    "sourceTier": "official",
+    "publishedAt": "2026-11-24T11:00:00.000Z",
+    "fetchedAt": "2026-12-23T10:58:35.659Z",
+    "excerpt": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "openai"
+    ],
+    "topics": [],
+    "clusterId": "f3aa9260f109"
+  },
+  {
+    "id": "ec442b764e04",
+    "title": "How Intentful uses dots to make more time for growth",
+    "url": "https://openai.com/business/customer-stories/intentful-dots",
+    "source": "openai-news",
+    "sourceName": "OpenAI News",
+    "sourceTier": "official",
+    "publishedAt": "2026-11-24T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T10:58:35.659Z",
+    "excerpt": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "openai"
+    ],
+    "topics": [
+      "nghien-cuu"
+    ],
+    "clusterId": "ec442b764e04"
+  },
+  {
+    "id": "7a6462e387eb",
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "url": "https://openai.com/business/customer-stories/ifood",
+    "source": "openai-news",
+    "sourceName": "OpenAI News",
+    "sourceTier": "official",
+    "publishedAt": "2026-11-24T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T10:58:35.659Z",
+    "excerpt": "",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "openai"
+    ],
+    "topics": [],
+    "clusterId": "7a6462e387eb"
+  },
+  {
+    "id": "99b93f3e1098",
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "source": "openai-news",
+    "sourceName": "OpenAI News",
+    "sourceTier": "official",
+    "publishedAt": "2026-11-24T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T10:58:35.659Z",
+    "excerpt": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "openai"
+    ],
+    "topics": [
+      "nghien-cuu"
+    ],
+    "clusterId": "99b93f3e1098"
+  },
+  {
+    "id": "1d0c151fefed",
+    "title": "OpenAI and Cisco introduce Shirudo",
+    "url": "https://openai.com/index/introducing-shirudo",
+    "source": "openai-news",
+    "sourceName": "OpenAI News",
+    "sourceTier": "official",
+    "publishedAt": "2026-11-23T21:20:00.000Z",
+    "fetchedAt": "2026-12-23T10:58:35.659Z",
+    "excerpt": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "openai"
+    ],
+    "topics": [
+      "cong-cu-dev"
+    ],
+    "clusterId": "1d0c151fefed"
+  },
+  {
+    "id": "61dcf1169479",
+    "title": "Finding faster quantum algorithms with agents and formal verification",
+    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "source": "google-deepmind",
+    "sourceName": "Google DeepMind",
+    "sourceTier": "official",
+    "publishedAt": "2026-11-23T16:59:40.000Z",
+    "fetchedAt": "2026-12-23T10:58:35.659Z",
+    "excerpt": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "google"
+    ],
+    "topics": [],
+    "clusterId": "61dcf1169479"
+  }
+]
