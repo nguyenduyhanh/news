@@ -76,8 +76,15 @@ export function dayKey(iso: string): string {
 
 export function formatDay(iso: string): string {
   return new Intl.DateTimeFormat("vi-VN", {
-    timeZone: TZ, weekday: "long", day: "numeric", month: "numeric", year: "numeric",
+    timeZone: TZ, weekday: "long", day: "numeric", month: "long",
   }).format(new Date(iso));
+}
+
+// Ví dụ "23/12 · 14:15", giờ Việt Nam. Trình duyệt đổi thành "2 giờ trước" khi tải trang.
+export function formatDateTime(iso: string): string {
+  const d = new Date(iso);
+  const day = new Intl.DateTimeFormat("vi-VN", { timeZone: TZ, day: "2-digit", month: "2-digit" }).format(d);
+  return `${day} · ${formatTime(iso)}`;
 }
 
 export function formatTime(iso: string): string {

@@ -1,6 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
-import StoryList from "../../components/StoryList.astro";
+import StoryGrid from "../../components/StoryGrid.astro";
+import PageHeader from "../../components/PageHeader.astro";
 import { companies } from "../../../config/tags.ts";
 import { allItems, toStories } from "../../lib/data.ts";
 
@@ -12,6 +13,6 @@ const def = companies[slug!];
 const stories = toStories(allItems().filter((i) => i.companies.includes(slug!)));
 ---
 <Base title={`Tin ${def.name}`} description={`Tin mới về ${def.name}.`}>
-  <h1 class="text-2xl font-bold">{def.name}</h1>
-  <div class="mt-4"><StoryList stories={stories} /></div>
+  <PageHeader title={def.name} description={`Tin mới về ${def.name} từ trang chính thức và báo công nghệ.`} count={stories.length} />
+  <div class="mt-6"><StoryGrid stories={stories} /></div>
 </Base>

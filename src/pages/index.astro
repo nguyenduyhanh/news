@@ -2,51 +2,79 @@
 import Base from "../layouts/Base.astro";
 import StoryCard from "../components/StoryCard.astro";
 import { sections } from "../../config/taxonomy.ts";
-import { allItems, toStories, itemsInCategory } from "../lib/data.ts";
+import { allItems, toStories, itemsInCategory, type Story } from "../lib/data.ts";
 
 const stories = toStories(allItems());
-// Nổi bật: sự kiện trong 48 giờ qua được nhiều nguồn đưa tin nhất.
+const used = new Set<string>();
+const take = (list: Story[], n: number) => {
+  const out = list.filter((s) => !used.has(s.main.id)).slice(0, n);
+  out.forEach((s) => used.add(s.main.id));
+  return out;
+};
+
+// Tin chính: sự kiện mới trong 48 giờ có nhiều nguồn nhất, ưu tiên tin chính thức.
 const since = new Date(Date.now() - 48 * 60 * 60 * 1000).toISOString();
-const featured = stories
-  .filter((s) => s.others.length > 0 && s.main.publishedAt >= since)
-  .sort((a, b) => b.others.length - a.others.length)
-  .slice(0, 3);
-const blocks = Object.entries(sections).map(([sid, s]) => ({
-  sid,
-  name: s.name,
-  cats: Object.entries(s.categories).map(([cid, c]) => ({
+const ranked = [...stories]
+  .filter((s) => s.main.publishedAt >= since)
+  .sort(
+    (a, b) =>
+      b.others.length - a.others.length ||
+      Number(b.main.sourceTier === "official") - Number(a.main.sourceTier === "official") ||
+      b.main.publishedAt.localeCompare(a.main.publishedAt),
+  );
+const [lead] = take(ranked.length ? ranked : stories, 1);
+const side = take(stories, 4);
+const latest = take(stories, 6);
+const blocks = Object.entries(sections).flatMap(([sid, s]) =>
+  Object.entries(s.categories).map(([cid, c]) => ({
     href: `/${sid}/${cid}`,
     name: c.name,
-    stories: toStories(itemsInCategory(sid, cid)).slice(0, 5),
+    description: c.description,
+    stories: toStories(itemsInCategory(sid, cid)).filter((x) => !used.has(x.main.id)).slice(0, 3),
   })),
-}));
+);
 ---
 <Base title="News" rss="/rss.xml">
-  {featured.length > 0 && (
-    <section class="mb-6 rounded-xl border border-amber-200 bg-amber-50 px-4 dark:border-amber-900/60 dark:bg-amber-950/30">
-      <h2 class="pt-4 text-sm font-semibold uppercase tracking-wide text-amber-800 dark:text-amber-300">Nổi bật hôm nay</h2>
-      <div class="divide-y divide-amber-200/70 dark:divide-amber-900/50">
-        {featured.map((s) => <StoryCard story={s} />)}
+  {!lead && (
+    <p class="rounded-2xl border border-dashed border-slate-300 py-16 text-center text-slate-500 dark:border-slate-700">
+      Chưa có tin. Chạy <code>npm run fetch</code> để lấy tin.
+    </p>
+  )}
+  {lead && (
+    <section class="grid gap-8 lg:grid-cols-3 lg:gap-10">
+      <div class="lg:col-span-2">
+        <StoryCard story={lead} variant="lead" />
+      </div>
+      <aside class="lg:border-l lg:border-slate-200 lg:pl-8 dark:lg:border-slate-800">
+        <h2 class="mb-4 text-xs font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400">Mới cập nhật</h2>
+        <div class="space-y-5">
+          {side.map((s) => <StoryCard story={s} variant="compact" />)}
+        </div>
+      </aside>
+    </section>
+  )}
+
+  {latest.length > 0 && (
+    <section class="mt-14">
+      <h2 class="mb-6 text-2xl font-extrabold tracking-tight">Tin mới nhất</h2>
+      <div class="grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+        {latest.map((s) => <StoryCard story={s} />)}
       </div>
     </section>
   )}
-  {blocks.map((b) => b.cats.map((c) => (
-    <section class="mb-8">
-      <div class="flex items-baseline justify-between border-b border-slate-200 pb-1 dark:border-slate-800">
-        <h2 class="text-lg font-bold">{c.name}</h2>
-        <a href={c.href} class="text-sm text-sky-700 hover:underline dark:text-sky-400">Xem thêm →</a>
-      </div>
-      {c.stories.length === 0 ? (
-        <p class="py-4 text-sm text-slate-500">Chưa có tin.</p>
-      ) : (
-        <div class="divide-y divide-slate-100 dark:divide-slate-900">
-          {c.stories.map((s) => <StoryCard story={s} showCategory={false} />)}
+
+  {blocks.filter((b) => b.stories.length > 0).map((b) => (
+    <section class="mt-14 rounded-3xl bg-slate-50 p-5 md:p-8 dark:bg-slate-900/60">
+      <div class="mb-6 flex items-end justify-between gap-4">
+        <div>
+          <h2 class="text-2xl font-extrabold tracking-tight">{b.name}</h2>
+          <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">{b.description}</p>
         </div>
-      )}
+        <a href={b.href} class="shrink-0 rounded-full bg-white px-4 py-2 text-sm font-semibold shadow-sm ring-1 ring-slate-200 hover:bg-slate-100 dark:bg-slate-800 dark:ring-slate-700 dark:hover:bg-slate-700">Xem tất cả</a>
+      </div>
+      <div class="grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+        {b.stories.map((s) => <StoryCard story={s} showCategory={false} />)}
+      </div>
     </section>
-  )))}
-  {blocks.map((b) => (
-    <p class="text-center text-sm"><a href={`/${b.sid}`} class="text-sky-700 hover:underline dark:text-sky-400">Xem mọi tin {b.name} →</a></p>
   ))}
-  {stories.length === 0 && <p class="py-8 text-center text-slate-500">Chưa có tin. Chạy <code>npm run fetch</code> để lấy tin.</p>}
 </Base>

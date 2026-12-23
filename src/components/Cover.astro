@@ -1,0 +1,28 @@
+---
+import type { NewsItem } from "../../lib/types.ts";
+import { coverFor } from "../lib/visual.ts";
+
+interface Props {
+  item: NewsItem;
+  size?: "lg" | "md" | "sm";
+}
+const { item, size = "md" } = Astro.props;
+const c = coverFor(item);
+const labelSize = { lg: "text-4xl md:text-5xl", md: "text-2xl", sm: "text-sm" }[size];
+---
+<div
+  class:list={[
+    "cover-pattern relative flex h-full w-full items-end overflow-hidden bg-gradient-to-br transition-transform duration-500 group-hover:scale-[1.03]",
+    c.gradient,
+    c.text,
+    size === "sm" ? "p-2" : "p-4 md:p-5",
+  ]}
+  aria-hidden="true"
+>
+  <span class:list={["font-extrabold leading-none tracking-tight drop-shadow-sm", labelSize]}>{c.label}</span>
+  {size !== "sm" && (
+    <span class="absolute right-3 top-3 rounded-full bg-black/25 px-2.5 py-1 text-[11px] font-medium text-white backdrop-blur-sm">
+      {item.sourceName}
+    </span>
+  )}
+</div>

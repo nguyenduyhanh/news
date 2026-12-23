@@ -1,0 +1,83 @@
+---
+import type { Story } from "../lib/data.ts";
+import { groupByDay, companyName } from "../lib/data.ts";
+import StoryCard from "./StoryCard.astro";
+
+interface Props {
+  stories: Story[];
+  showCategory?: boolean;
+  filter?: boolean; // hiện thanh lọc theo công ty
+  limit?: number;
+}
+const { stories, showCategory = true, filter = false, limit = 300 } = Astro.props;
+const shown = stories.slice(0, limit);
+const days = groupByDay(shown);
+const companyIds = [...new Set(shown.flatMap((s) => [s.main, ...s.others].flatMap((i) => i.companies)))].sort();
+---
+{shown.length === 0 && (
+  <p class="rounded-2xl border border-dashed border-slate-300 py-12 text-center text-slate-500 dark:border-slate-700">
+    Chưa có tin. Chạy <code>npm run fetch</code> để lấy tin.
+  </p>
+)}
+{filter && companyIds.length > 1 && (
+  <div class="story-filter no-scrollbar -mx-4 mb-2 flex gap-2 overflow-x-auto px-4 pb-1 text-sm">
+    <button type="button" data-company="" aria-pressed="true">Tất cả</button>
+    {companyIds.map((c) => <button type="button" data-company={c} aria-pressed="false">{companyName(c)}</button>)}
+  </div>
+)}
+<div class="story-grid">
+  {days.map((d) => (
+    <section class="story-day">
+      <h2 class="mb-4 mt-8 flex items-center gap-3 text-sm font-semibold capitalize text-slate-500 dark:text-slate-400">
+        {d.label}
+        <span class="h-px flex-1 bg-slate-200 dark:bg-slate-800"></span>
+      </h2>
+      <div class="grid gap-x-6 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">
+        {d.stories.map((s) => <StoryCard story={s} showCategory={showCategory} />)}
+      </div>
+    </section>
+  ))}
+</div>
+<style>
+  .story-filter button {
+    white-space: nowrap;
+    border-radius: 9999px;
+    padding: 0.375rem 0.875rem;
+    font-weight: 500;
+    color: rgb(71 85 105);
+    background: rgb(241 245 249);
+    transition: background 0.15s;
+  }
+  .story-filter button:hover {
+    background: rgb(226 232 240);
+  }
+  .story-filter button[aria-pressed="true"] {
+    background: rgb(15 23 42);
+    color: white;
+  }
+  :global(.dark) .story-filter button {
+    color: rgb(203 213 225);
+    background: rgb(30 41 59);
+  }
+  :global(.dark) .story-filter button[aria-pressed="true"] {
+    background: white;
+    color: rgb(15 23 42);
+  }
+</style>
+<script>
+  for (const bar of document.querySelectorAll<HTMLElement>(".story-filter")) {
+    const grid = bar.nextElementSibling as HTMLElement;
+    bar.addEventListener("click", (e) => {
+      const btn = (e.target as HTMLElement).closest("button");
+      if (!btn) return;
+      const company = btn.dataset.company ?? "";
+      bar.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+      grid.querySelectorAll<HTMLElement>("article").forEach((a) => {
+        a.hidden = !!company && !(a.dataset.companies ?? "").split(" ").includes(company);
+      });
+      grid.querySelectorAll<HTMLElement>(".story-day").forEach((d) => {
+        d.hidden = !d.querySelector("article:not([hidden])");
+      });
+    });
+  }
+</script>

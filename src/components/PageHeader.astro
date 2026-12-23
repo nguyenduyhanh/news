@@ -1,0 +1,17 @@
+---
+interface Props {
+  title: string;
+  description?: string;
+  crumb?: { href: string; label: string };
+  notice?: string;
+  count?: number;
+}
+const { title, description, crumb, notice, count } = Astro.props;
+---
+<div class="border-b border-slate-200 pb-6 dark:border-slate-800">
+  {crumb && <a href={crumb.href} class="text-sm font-medium text-slate-500 hover:text-slate-900 dark:hover:text-white">← {crumb.label}</a>}
+  <h1 class="mt-1 text-3xl font-extrabold tracking-tight md:text-4xl">{title}</h1>
+  {description && <p class="mt-2 max-w-2xl text-slate-600 dark:text-slate-300">{description}</p>}
+  {typeof count === "number" && <p class="mt-1 text-sm text-slate-500">{count} tin gần đây</p>}
+  {notice && <p class="mt-3 rounded-lg bg-amber-50 px-3 py-2 text-sm text-amber-900 dark:bg-amber-950/40 dark:text-amber-200">{notice}</p>}
+</div>
