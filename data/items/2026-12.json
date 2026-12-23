@@ -1,5 +1,46 @@
 [
   {
+    "id": "fdfe33f0c4b2",
+    "title": "DeepSeek vừa nói mình huấn luyện AI bằng cả chip Huawei lẫn Nvidia: Trung Quốc đã bớt phụ thuộc Mỹ?",
+    "url": "https://genk.vn/deepseek-vua-noi-minh-huan-luyen-ai-bang-ca-chip-huawei-lan-nvidia-trung-quoc-da-bot-phu-thuoc-my-16526121717170497.chn",
+    "source": "genk-ai",
+    "sourceName": "Genk AI",
+    "sourceTier": "press",
+    "attribution": "Theo Genk.vn",
+    "publishedAt": "2026-12-23T13:59:00.000Z",
+    "fetchedAt": "2026-12-23T14:15:30.690Z",
+    "excerpt": "DeepSeek ra bản nâng cấp V4.1-Flash-1214 ngày 14/12, cho tải miễn phí theo giấy phép MIT. Hãng nói đã dùng chip Ascend 950DT của Huawei cùng GPU Nvidia để huấn luyện, nhưng không nói rõ dùng mỗi loại…",
+    "lang": "vi",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [],
+    "clusterId": "fdfe33f0c4b2"
+  },
+  {
+    "id": "87fb72a10355",
+    "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+    "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+    "source": "ars-technica",
+    "sourceName": "Ars Technica",
+    "sourceTier": "press",
+    "publishedAt": "2026-12-23T12:00:55.000Z",
+    "fetchedAt": "2026-12-23T14:15:30.690Z",
+    "excerpt": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": null,
+    "extraCategories": [],
+    "companies": [],
+    "topics": [
+      "chinh-sach"
+    ],
+    "clusterId": "87fb72a10355"
+  },
+  {
     "id": "fdface3c9466",
     "title": "Microsoft cảnh báo AI giao tiếp bằng ngôn ngữ riêng, nhưng thứ thực sự đáng sợ lại nằm chỗ khác",
     "url": "https://genk.vn/microsoft-canh-bao-ai-giao-tiep-bang-ngon-ngu-rieng-nhung-thu-thuc-su-dang-so-lai-nam-cho-khac-165261223111912529.chn",
@@ -19,6 +60,26 @@
     ],
     "topics": [],
     "clusterId": "fdface3c9466"
+  },
+  {
+    "id": "f73cadd1f18e",
+    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-23T06:40:37.000Z",
+    "fetchedAt": "2026-12-23T14:15:30.690Z",
+    "excerpt": "162 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic"
+    ],
+    "topics": [],
+    "clusterId": "f73cadd1f18e"
   },
   {
     "id": "e3459f7714b3",

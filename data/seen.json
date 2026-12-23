@@ -215,7 +215,10 @@
     "https://github.com/anomalyco/blood",
     "https://github.com/anthropics/crypto-notes",
     "https://comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-    "https://aurorasilicon.org"
+    "https://aurorasilicon.org",
+    "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit",
+    "https://genk.vn/deepseek-vua-noi-minh-huan-luyen-ai-bang-ca-chip-huawei-lan-nvidia-trung-quoc-da-bot-phu-thuoc-my-16526121717170497.chn",
+    "https://metr.org/blog/2026-12-22-anthropic-control-assessment"
   ],
   "titles": [
     "joint statement from anthropic and openai on recent advances in cryptography",
@@ -433,6 +436,9 @@
     "the blood programming language",
     "anthropic s crypto notes",
     "claude won t finish an xss audit on my own website without defense access",
-    "linux on apple silicon m1 m6"
+    "linux on apple silicon m1 m6",
+    "trump admin cites baaja to dismiss washington tribe s burial grounds lawsuit",
+    "deepseek vừa nói mình huấn luyện ai bằng cả chip huawei lẫn nvidia trung quốc đã bớt phụ thuộc mỹ",
+    "independent assessment of anthropic s agent control and monitoring systems"
   ]
 }
