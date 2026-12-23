@@ -1,0 +1,17 @@
+---
+import Base from "../../layouts/Base.astro";
+import StoryList from "../../components/StoryList.astro";
+import { topics } from "../../../config/tags.ts";
+import { allItems, toStories } from "../../lib/data.ts";
+
+export function getStaticPaths() {
+  return Object.keys(topics).map((slug) => ({ params: { slug } }));
+}
+const { slug } = Astro.params;
+const def = topics[slug!];
+const stories = toStories(allItems().filter((i) => i.topics.includes(slug!)));
+---
+<Base title={def.name} description={`Tin về ${def.name.toLowerCase()}.`}>
+  <h1 class="text-2xl font-bold">{def.name}</h1>
+  <div class="mt-4"><StoryList stories={stories} filter /></div>
+</Base>

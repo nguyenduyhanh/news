@@ -1,0 +1,99 @@
+// Đọc tin từ data/items/*.json khi build.
+import type { NewsItem } from "../../lib/types.ts";
+import { sections } from "../../config/taxonomy.ts";
+import { companies, topics } from "../../config/tags.ts";
+
+const files = import.meta.glob<{ default: NewsItem[] }>("../../data/items/*.json", { eager: true });
+
+// Chỉ dùng vài tháng gần nhất để trang nhẹ.
+const MONTHS_TO_SHOW = 3;
+
+export function allItems(): NewsItem[] {
+  const keys = Object.keys(files).sort().slice(-MONTHS_TO_SHOW);
+  return keys
+    .flatMap((k) => files[k].default)
+    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+}
+
+export interface Story {
+  main: NewsItem;
+  others: NewsItem[]; // các báo khác cùng đưa tin
+}
+
+const tierOrder = { official: 0, press: 1, community: 2 } as const;
+
+// Gộp các tin cùng clusterId thành một sự kiện, tin chính thức làm tin chính.
+export function toStories(items: NewsItem[]): Story[] {
+  const groups = new Map<string, NewsItem[]>();
+  for (const it of items) {
+    if (!groups.has(it.clusterId)) groups.set(it.clusterId, []);
+    groups.get(it.clusterId)!.push(it);
+  }
+  const stories: Story[] = [];
+  for (const group of groups.values()) {
+    group.sort(
+      (a, b) => tierOrder[a.sourceTier] - tierOrder[b.sourceTier] || a.publishedAt.localeCompare(b.publishedAt),
+    );
+    stories.push({ main: group[0], others: group.slice(1) });
+  }
+  const latest = (s: Story) =>
+    [s.main, ...s.others].reduce((m, i) => (i.publishedAt > m ? i.publishedAt : m), s.main.publishedAt);
+  return stories.sort((a, b) => latest(b).localeCompare(latest(a)));
+}
+
+export function itemsInSection(section: string): NewsItem[] {
+  return allItems().filter((i) => i.section === section);
+}
+
+export function itemsInCategory(section: string, category: string): NewsItem[] {
+  return allItems().filter((i) => i.section === section && i.category === category);
+}
+
+export function sectionName(id: string): string {
+  return sections[id]?.name ?? id;
+}
+
+export function categoryName(section: string, id: string | null): string | null {
+  if (!id) return null;
+  return sections[section]?.categories[id]?.name ?? id;
+}
+
+export function companyName(id: string): string {
+  return companies[id]?.name ?? id;
+}
+
+export function topicName(id: string): string {
+  return topics[id]?.name ?? id;
+}
+
+const TZ = "Asia/Ho_Chi_Minh";
+
+export function dayKey(iso: string): string {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(
+    new Date(iso),
+  );
+}
+
+export function formatDay(iso: string): string {
+  return new Intl.DateTimeFormat("vi-VN", {
+    timeZone: TZ, weekday: "long", day: "numeric", month: "numeric", year: "numeric",
+  }).format(new Date(iso));
+}
+
+export function formatTime(iso: string): string {
+  return new Intl.DateTimeFormat("vi-VN", { timeZone: TZ, hour: "2-digit", minute: "2-digit" }).format(new Date(iso));
+}
+
+export function groupByDay(stories: Story[]): { day: string; label: string; stories: Story[] }[] {
+  const out: { day: string; label: string; stories: Story[] }[] = [];
+  for (const s of stories) {
+    const day = dayKey(s.main.publishedAt);
+    let g = out.find((x) => x.day === day);
+    if (!g) {
+      g = { day, label: formatDay(s.main.publishedAt), stories: [] };
+      out.push(g);
+    }
+    g.stories.push(s);
+  }
+  return out;
+}

@@ -1,0 +1,52 @@
+---
+import Base from "../layouts/Base.astro";
+import StoryCard from "../components/StoryCard.astro";
+import { sections } from "../../config/taxonomy.ts";
+import { allItems, toStories, itemsInCategory } from "../lib/data.ts";
+
+const stories = toStories(allItems());
+// Nổi bật: sự kiện trong 48 giờ qua được nhiều nguồn đưa tin nhất.
+const since = new Date(Date.now() - 48 * 60 * 60 * 1000).toISOString();
+const featured = stories
+  .filter((s) => s.others.length > 0 && s.main.publishedAt >= since)
+  .sort((a, b) => b.others.length - a.others.length)
+  .slice(0, 3);
+const blocks = Object.entries(sections).map(([sid, s]) => ({
+  sid,
+  name: s.name,
+  cats: Object.entries(s.categories).map(([cid, c]) => ({
+    href: `/${sid}/${cid}`,
+    name: c.name,
+    stories: toStories(itemsInCategory(sid, cid)).slice(0, 5),
+  })),
+}));
+---
+<Base title="News" rss="/rss.xml">
+  {featured.length > 0 && (
+    <section class="mb-6 rounded-xl border border-amber-200 bg-amber-50 px-4 dark:border-amber-900/60 dark:bg-amber-950/30">
+      <h2 class="pt-4 text-sm font-semibold uppercase tracking-wide text-amber-800 dark:text-amber-300">Nổi bật hôm nay</h2>
+      <div class="divide-y divide-amber-200/70 dark:divide-amber-900/50">
+        {featured.map((s) => <StoryCard story={s} />)}
+      </div>
+    </section>
+  )}
+  {blocks.map((b) => b.cats.map((c) => (
+    <section class="mb-8">
+      <div class="flex items-baseline justify-between border-b border-slate-200 pb-1 dark:border-slate-800">
+        <h2 class="text-lg font-bold">{c.name}</h2>
+        <a href={c.href} class="text-sm text-sky-700 hover:underline dark:text-sky-400">Xem thêm →</a>
+      </div>
+      {c.stories.length === 0 ? (
+        <p class="py-4 text-sm text-slate-500">Chưa có tin.</p>
+      ) : (
+        <div class="divide-y divide-slate-100 dark:divide-slate-900">
+          {c.stories.map((s) => <StoryCard story={s} showCategory={false} />)}
+        </div>
+      )}
+    </section>
+  )))}
+  {blocks.map((b) => (
+    <p class="text-center text-sm"><a href={`/${b.sid}`} class="text-sky-700 hover:underline dark:text-sky-400">Xem mọi tin {b.name} →</a></p>
+  ))}
+  {stories.length === 0 && <p class="py-8 text-center text-slate-500">Chưa có tin. Chạy <code>npm run fetch</code> để lấy tin.</p>}
+</Base>

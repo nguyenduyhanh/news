@@ -1,0 +1,67 @@
+---
+import type { Story } from "../lib/data.ts";
+import { groupByDay, companyName } from "../lib/data.ts";
+import StoryCard from "./StoryCard.astro";
+
+interface Props {
+  stories: Story[];
+  showCategory?: boolean;
+  // Hiện nút lọc theo công ty.
+  filter?: boolean;
+  limit?: number;
+}
+const { stories, showCategory = true, filter = false, limit = 300 } = Astro.props;
+const shown = stories.slice(0, limit);
+const days = groupByDay(shown);
+const companyIds = [...new Set(shown.flatMap((s) => [s.main, ...s.others].flatMap((i) => i.companies)))].sort();
+---
+{shown.length === 0 && (
+  <p class="py-8 text-center text-slate-500">Chưa có tin. Chạy <code>npm run fetch</code> để lấy tin.</p>
+)}
+{filter && companyIds.length > 1 && (
+  <div class="story-filter mb-2 flex flex-wrap gap-1.5 text-xs">
+    <button type="button" data-company="" class="active rounded-full border border-slate-300 px-2.5 py-1 dark:border-slate-700">Tất cả</button>
+    {companyIds.map((c) => (
+      <button type="button" data-company={c} class="rounded-full border border-slate-300 px-2.5 py-1 dark:border-slate-700">{companyName(c)}</button>
+    ))}
+  </div>
+)}
+<div class="story-list">
+  {days.map((d) => (
+    <section class="story-day">
+      <h2 class="mt-6 border-b border-slate-200 pb-1 text-sm font-semibold capitalize text-slate-500 dark:border-slate-800 dark:text-slate-400">{d.label}</h2>
+      <div class="divide-y divide-slate-100 dark:divide-slate-900">
+        {d.stories.map((s) => <StoryCard story={s} showCategory={showCategory} />)}
+      </div>
+    </section>
+  ))}
+</div>
+<style>
+  .story-filter button.active {
+    background: rgb(15 23 42);
+    color: white;
+    border-color: rgb(15 23 42);
+  }
+  :global(.dark) .story-filter button.active {
+    background: white;
+    color: rgb(15 23 42);
+  }
+</style>
+<script>
+  for (const bar of document.querySelectorAll<HTMLElement>(".story-filter")) {
+    const list = bar.nextElementSibling as HTMLElement;
+    bar.addEventListener("click", (e) => {
+      const btn = (e.target as HTMLElement).closest("button");
+      if (!btn) return;
+      const company = btn.dataset.company ?? "";
+      bar.querySelectorAll("button").forEach((b) => b.classList.toggle("active", b === btn));
+      list.querySelectorAll<HTMLElement>("article").forEach((a) => {
+        const has = !company || (a.dataset.companies ?? "").split(" ").includes(company);
+        a.hidden = !has;
+      });
+      list.querySelectorAll<HTMLElement>(".story-day").forEach((d) => {
+        d.hidden = !d.querySelector("article:not([hidden])");
+      });
+    });
+  }
+</script>

@@ -1,0 +1,24 @@
+{
+  "urls": [
+    "https://anthropic.com/news/joint-statement-cryptography",
+    "https://anthropic.com/news/updating-claudes-constitution",
+    "https://anthropic.com/news/piloting-a-speed-limit",
+    "https://anthropic.com/news/expanding-safeguards-ai-research",
+    "https://anthropic.com/news/model-hardware-standard-arm",
+    "https://anthropic.com/news/disrupting-deceptive-recruitment-russia",
+    "https://anthropic.com/news/policy-principles-embedded-evaluators",
+    "https://anthropic.com/news/risk-report-updates",
+    "https://anthropic.com/news/joint-statement-post-quantum-cryptography"
+  ],
+  "titles": [
+    "joint statement from anthropic and openai on recent advances in cryptography",
+    "updating claude s constitution",
+    "piloting a speed limit on ai self improvement",
+    "expanding our safeguards on ai research",
+    "advancing the model hardware standard with arm",
+    "disrupting the use of claude in a deceptive recruitment operation for russia s war in ukraine",
+    "policy principles for embedding independent evaluators in frontier ai companies",
+    "updating the alignment and ai r d risk assessments from our august risk report",
+    "joint statement on transition to post quantum cryptography"
+  ]
+}

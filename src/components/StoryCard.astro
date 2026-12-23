@@ -1,0 +1,52 @@
+---
+import type { Story } from "../lib/data.ts";
+import { categoryName, companyName, topicName, formatTime } from "../lib/data.ts";
+
+interface Props {
+  story: Story;
+  showCategory?: boolean;
+}
+const { story, showCategory = true } = Astro.props;
+const { main, others } = story;
+const cat = categoryName(main.section, main.category);
+const allCompanies = [...new Set([main, ...others].flatMap((i) => i.companies))];
+---
+<article class="py-4" data-companies={allCompanies.join(" ")} data-topics={main.topics.join(" ")}>
+  <div class="mb-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-500 dark:text-slate-400">
+    <span class="font-medium text-slate-700 dark:text-slate-200">{main.sourceName}</span>
+    {main.sourceTier === "official" && (
+      <span class="rounded bg-emerald-100 px-1.5 py-0.5 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300">Chính thức</span>
+    )}
+    <time datetime={main.publishedAt}>{formatTime(main.publishedAt)}</time>
+    {showCategory && cat && (
+      <a href={`/${main.section}/${main.category}`} class="rounded bg-sky-100 px-1.5 py-0.5 text-sky-800 dark:bg-sky-900/40 dark:text-sky-300">{cat}</a>
+    )}
+  </div>
+  <h3 class="text-base font-semibold leading-snug">
+    <a href={main.url} target="_blank" rel="noopener noreferrer" class="hover:underline">{main.title}</a>
+  </h3>
+  {main.excerpt && <p class="mt-1 text-sm text-slate-600 dark:text-slate-300">{main.excerpt}</p>}
+  <div class="mt-2 flex flex-wrap items-center gap-1.5 text-xs">
+    {allCompanies.map((c) => (
+      <a href={`/cong-ty/${c}`} class="rounded-full border border-slate-200 px-2 py-0.5 text-slate-600 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800">{companyName(c)}</a>
+    ))}
+    {main.topics.map((t) => (
+      <a href={`/chu-de/${t}`} class="rounded-full bg-slate-100 px-2 py-0.5 text-slate-600 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700">{topicName(t)}</a>
+    ))}
+    <a href={main.url} target="_blank" rel="noopener noreferrer" class="ml-auto font-medium text-sky-700 hover:underline dark:text-sky-400">Đọc bài gốc →</a>
+  </div>
+  {main.attribution && <p class="mt-1 text-xs italic text-slate-500">{main.attribution}</p>}
+  {others.length > 0 && (
+    <details class="mt-2 text-sm">
+      <summary class="cursor-pointer text-slate-500 dark:text-slate-400">Các báo khác cũng đưa tin ({others.length})</summary>
+      <ul class="mt-1 space-y-1 pl-4">
+        {others.map((o) => (
+          <li>
+            <a href={o.url} target="_blank" rel="noopener noreferrer" class="hover:underline">{o.title}</a>
+            <span class="text-xs text-slate-500"> · {o.sourceName}{o.attribution ? ` (${o.attribution})` : ""}</span>
+          </li>
+        ))}
+      </ul>
+    </details>
+  )}
+</article>

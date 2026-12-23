@@ -1,0 +1,19 @@
+---
+import Base from "../../layouts/Base.astro";
+import StoryList from "../../components/StoryList.astro";
+import { sections } from "../../../config/taxonomy.ts";
+import { itemsInSection, toStories } from "../../lib/data.ts";
+
+export function getStaticPaths() {
+  return Object.keys(sections).map((section) => ({ params: { section } }));
+}
+const { section } = Astro.params;
+const def = sections[section!];
+const stories = toStories(itemsInSection(section!));
+---
+<Base title={def.name} description={def.description} rss={`/${section}/rss.xml`}>
+  <h1 class="text-2xl font-bold">{def.name}</h1>
+  <p class="mt-1 text-sm text-slate-600 dark:text-slate-300">{def.description}</p>
+  {def.notice && <p class="mt-2 rounded bg-amber-50 px-3 py-2 text-sm text-amber-900 dark:bg-amber-950/40 dark:text-amber-200">{def.notice}</p>}
+  <div class="mt-4"><StoryList stories={stories} filter /></div>
+</Base>
