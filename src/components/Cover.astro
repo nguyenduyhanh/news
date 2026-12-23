@@ -8,11 +8,11 @@ interface Props {
 }
 const { item, size = "md" } = Astro.props;
 const c = coverFor(item);
-const labelSize = { lg: "text-4xl md:text-5xl", md: "text-2xl", sm: "text-sm" }[size];
+const labelSize = { lg: "text-4xl", md: "text-2xl", sm: "text-sm" }[size];
 ---
 <div
   class:list={[
-    "cover-pattern relative flex h-full w-full items-end overflow-hidden bg-gradient-to-br transition-transform duration-500 group-hover:scale-[1.03]",
+    "cover-pattern relative flex h-full w-full items-end overflow-hidden bg-gradient-to-br",
     c.gradient,
     c.text,
     size === "sm" ? "p-2" : "p-4 md:p-5",

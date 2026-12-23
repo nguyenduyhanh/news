@@ -1,0 +1,17 @@
+---
+import type { NewsItem } from "../../lib/types.ts";
+import { categoryName, companyName } from "../lib/data.ts";
+import { categoryAccent } from "../lib/visual.ts";
+
+interface Props {
+  item: NewsItem;
+  companies: string[];
+  showCategory?: boolean;
+}
+const { item, companies, showCategory = true } = Astro.props;
+const cat = showCategory ? categoryName(item.section, item.category) : null;
+const parts = [cat, companies[0] ? companyName(companies[0]) : null].filter(Boolean);
+---
+{parts.length > 0 && (
+  <p class:list={["text-[11px] font-bold uppercase tracking-[0.12em]", categoryAccent(item.category)]}>{parts.join(" · ")}</p>
+)}

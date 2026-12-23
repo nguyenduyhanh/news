@@ -1,0 +1,32 @@
+---
+import { sections } from "../../config/taxonomy.ts";
+import { allItems, toStories, itemsInCategory } from "../lib/data.ts";
+import RankedList from "./RankedList.astro";
+import SectionList from "./SectionList.astro";
+
+interface Props {
+  exclude?: string[]; // id tin đã hiện ở cột chính
+  hideCategory?: string;
+}
+const { exclude = [], hideCategory } = Astro.props;
+const skip = new Set(exclude);
+// Nhiều nguồn đưa tin trong 7 ngày qua.
+const since = new Date(Date.now() - 7 * 24 * 60 * 60 * 1000).toISOString();
+const ranked = toStories(allItems())
+  .filter((s) => s.others.length > 0 && s.main.publishedAt >= since)
+  .sort((a, b) => b.others.length - a.others.length || b.main.publishedAt.localeCompare(a.main.publishedAt))
+  .slice(0, 5);
+const blocks = Object.entries(sections).flatMap(([sid, s]) =>
+  Object.entries(s.categories)
+    .filter(([cid]) => cid !== hideCategory)
+    .map(([cid, c]) => ({
+      href: `/${sid}/${cid}`,
+      name: c.name,
+      stories: toStories(itemsInCategory(sid, cid)).filter((x) => !skip.has(x.main.id)).slice(0, 5),
+    })),
+);
+---
+<div class="space-y-10">
+  <RankedList title="Nhiều nguồn đưa tin" stories={ranked} note={(s) => `${s.others.length + 1} nguồn · ${s.main.sourceName}`} />
+  {blocks.map((b) => <SectionList title={b.name} href={b.href} stories={b.stories} />)}
+</div>

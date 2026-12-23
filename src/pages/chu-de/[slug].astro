@@ -1,6 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
-import StoryGrid from "../../components/StoryGrid.astro";
+import Timeline from "../../components/Timeline.astro";
+import Sidebar from "../../components/Sidebar.astro";
 import PageHeader from "../../components/PageHeader.astro";
 import { topics } from "../../../config/tags.ts";
 import { allItems, toStories } from "../../lib/data.ts";
@@ -14,5 +15,8 @@ const stories = toStories(allItems().filter((i) => i.topics.includes(slug!)));
 ---
 <Base title={def.name} description={`Tin về ${def.name.toLowerCase()}.`}>
   <PageHeader title={def.name} count={stories.length} />
-  <div class="mt-6"><StoryGrid stories={stories} filter /></div>
+  <div class="mt-8 grid gap-12 lg:grid-cols-12">
+    <section class="lg:col-span-8"><Timeline stories={stories} filter /></section>
+    <aside class="lg:col-span-4"><div class="lg:sticky lg:top-28"><Sidebar /></div></aside>
+  </div>
 </Base>
