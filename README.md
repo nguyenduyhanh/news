@@ -63,7 +63,12 @@ Mở `config/sources.ts`:
 
 Trước khi thêm nguồn, mở thử địa chỉ RSS và đọc điều khoản sử dụng. Ví dụ Genk yêu cầu ghi "Theo Genk.vn" (đã đặt trong trường `attribution`), VnExpress chỉ cho dùng miễn phí với mục đích cá nhân và phi lợi nhuận.
 
-Nguồn đang tắt vì chưa kiểm tra được địa chỉ RSS: Mistral AI, The Verge AI. Meta AI và xAI chưa có nguồn riêng, tin của họ đến qua báo công nghệ.
+Nguồn đang tắt:
+
+- Mistral AI, The Verge AI: chưa kiểm tra được địa chỉ RSS.
+- VnExpress Khoa học công nghệ, Genk Công nghệ: lần chạy thử đầu tiên trên GitHub Actions (23/12/2026) nhận lỗi 404. Thử `npm run fetch` trên máy sau khi bật lại, chạy được thì để bật.
+
+Meta AI và xAI chưa có nguồn riêng, tin của họ đến qua báo công nghệ.
 
 ## Thêm lĩnh vực mới (ví dụ Tài chính)
 

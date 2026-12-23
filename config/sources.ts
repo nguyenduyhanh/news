@@ -144,7 +144,9 @@ export const sources: SourceDef[] = [
     name: "VnExpress Khoa học công nghệ",
     type: "rss",
     url: "https://vnexpress.net/rss/khoa-hoc-cong-nghe.rss",
-    enabled: true,
+    // Tắt từ 23/12/2026: GitHub Actions nhận lỗi 404, dù trang vnexpress.net/rss vẫn liệt kê địa chỉ này.
+    // Thử chạy trên máy (npm run fetch) rồi bật lại nếu chạy được.
+    enabled: false,
     tier: "press",
     lang: "vi",
     section: "cong-nghe",
@@ -168,7 +170,9 @@ export const sources: SourceDef[] = [
     name: "Genk Công nghệ",
     type: "rss",
     url: "https://genk.vn/rss/cong-nghe.rss",
-    enabled: true,
+    // Tắt từ 23/12/2026: GitHub Actions nhận lỗi 404 (Genk AI cùng trang vẫn chạy tốt).
+    // Thử lại địa chỉ này hoặc chọn mục khác ở genk.vn/rss.chn, ví dụ Tin ICT.
+    enabled: false,
     tier: "press",
     lang: "vi",
     section: "cong-nghe",
