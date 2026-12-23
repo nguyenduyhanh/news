@@ -218,7 +218,19 @@
     "https://aurorasilicon.org",
     "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit",
     "https://genk.vn/deepseek-vua-noi-minh-huan-luyen-ai-bang-ca-chip-huawei-lan-nvidia-trung-quoc-da-bot-phu-thuoc-my-16526121717170497.chn",
-    "https://metr.org/blog/2026-12-22-anthropic-control-assessment"
+    "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+    "https://openai.com/index/animating-worlds",
+    "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+    "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+    "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
+    "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
+    "https://genk.vn/anthropic-tuyen-bo-huan-luyen-xong-ai-xin-hon-opus-56-nhung-cam-nhan-vien-dung-vao-mot-viec-165261223215519497.chn",
+    "https://vectorware.com/blog/beating-cuda-with-ordinary-rust",
+    "https://github.com/erfanzar/inferrex",
+    "https://notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "https://github.com/minimaxir/hacker-news-undocumented",
+    "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+    "https://bitblueten.de/posts/2026-01-24-github-ipv6"
   ],
   "titles": [
     "joint statement from anthropic and openai on recent advances in cryptography",
@@ -439,6 +451,18 @@
     "linux on apple silicon m1 m6",
     "trump admin cites baaja to dismiss washington tribe s burial grounds lawsuit",
     "deepseek vừa nói mình huấn luyện ai bằng cả chip huawei lẫn nvidia trung quốc đã bớt phụ thuộc mỹ",
-    "independent assessment of anthropic s agent control and monitoring systems"
+    "independent assessment of anthropic s agent control and monitoring systems",
+    "animating worlds",
+    "inside anthropic ai agents run the show and humans try to catch up",
+    "cloudflare reports 3 000 jump in cyberattack response calls in december as ai hacking takes off",
+    "avoid americanisms drowning in ai complaints uk judge suggests better prompts",
+    "us ai regulations from principles to a lack of actions",
+    "anthropic tuyên bố huấn luyện xong ai xịn hơn opus 5 6 nhưng cấm nhân viên dùng vào một việc",
+    "beating optimized cuda with ordinary rust",
+    "show hn inferrax rust and metal 4 1 llm engine running 95b moe in 23 gib",
+    "claude 5 6 kills guaranteed json outputs and bills you when it fails",
+    "undocumented hacker news features",
+    "microsoft s 1 4b buildings",
+    "using github from ipv6 only hosts"
   ]
 }
