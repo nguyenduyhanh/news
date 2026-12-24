@@ -1,5 +1,104 @@
 [
   {
+    "id": "95c68ee57018",
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "source": "techcrunch-ai",
+    "sourceName": "TechCrunch AI",
+    "sourceTier": "press",
+    "publishedAt": "2026-12-24T22:32:42.000Z",
+    "fetchedAt": "2026-12-24T22:57:46.451Z",
+    "excerpt": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "openai"
+    ],
+    "topics": [],
+    "clusterId": "95c68ee57018"
+  },
+  {
+    "id": "b37816112f40",
+    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+    "url": "https://github.com/openai/codex/issues/70477",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-24T20:02:13.000Z",
+    "fetchedAt": "2026-12-24T22:57:46.451Z",
+    "excerpt": "395 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "openai"
+    ],
+    "topics": [],
+    "clusterId": "b37816112f40"
+  },
+  {
+    "id": "e1e483354d52",
+    "title": "Why tech made us feel insane this year",
+    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "source": "techcrunch-ai",
+    "sourceName": "TechCrunch AI",
+    "sourceTier": "press",
+    "publishedAt": "2026-12-24T16:01:28.000Z",
+    "fetchedAt": "2026-12-24T22:57:46.451Z",
+    "excerpt": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "e1e483354d52"
+  },
+  {
+    "id": "030bc2c4c896",
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "source": "techcrunch-ai",
+    "sourceName": "TechCrunch AI",
+    "sourceTier": "press",
+    "publishedAt": "2026-12-24T15:00:00.000Z",
+    "fetchedAt": "2026-12-24T22:57:46.451Z",
+    "excerpt": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic",
+      "openai"
+    ],
+    "topics": [
+      "san-pham"
+    ],
+    "clusterId": "030bc2c4c896"
+  },
+  {
+    "id": "9647fb78edb3",
+    "title": "Rust 1.101",
+    "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-24T14:10:34.000Z",
+    "fetchedAt": "2026-12-24T22:57:46.451Z",
+    "excerpt": "172 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "lap-trinh",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "9647fb78edb3"
+  },
+  {
     "id": "c0a3720a89ed",
     "title": "Meta Glasses Banned in the Netherlands",
     "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
@@ -118,6 +217,26 @@
     "companies": [],
     "topics": [],
     "clusterId": "20c1ebafc5f1"
+  },
+  {
+    "id": "40449e30a4d7",
+    "title": "Samsung moves SmartThings API access behind paywall",
+    "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-24T08:12:25.000Z",
+    "fetchedAt": "2026-12-24T22:57:46.451Z",
+    "excerpt": "262 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "lap-trinh",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [
+      "cong-cu-dev"
+    ],
+    "clusterId": "40449e30a4d7"
   },
   {
     "id": "0a1c79c8edc7",
@@ -239,6 +358,28 @@
     "companies": [],
     "topics": [],
     "clusterId": "3ac06279d1ef"
+  },
+  {
+    "id": "debce992689f",
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-23T19:17:45.000Z",
+    "fetchedAt": "2026-12-24T22:57:46.451Z",
+    "excerpt": "743 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [
+      "lap-trinh"
+    ],
+    "companies": [],
+    "topics": [
+      "cong-cu-dev"
+    ],
+    "clusterId": "debce992689f"
   },
   {
     "id": "7961b417b7e5",

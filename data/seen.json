@@ -246,7 +246,14 @@
     "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
     "https://reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24",
     "https://fastcompany.com/91648185/palmpilot-apps",
-    "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
+    "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+    "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
+    "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+    "https://semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "https://github.com/openai/codex/issues/70477",
+    "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+    "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0"
   ],
   "titles": [
     "joint statement from anthropic and openai on recent advances in cryptography",
@@ -495,6 +502,13 @@
     "meta glasses banned in the netherlands",
     "dutch court orders meta to halt sales of smart glasses in the netherlands",
     "the palmpilot was a software wonderland no app store required",
-    "firecracker vs gvisor for ai agent sandboxes"
+    "firecracker vs gvisor for ai agent sandboxes",
+    "in defense of openai s anti capitalist poet ai agents",
+    "why tech made us feel insane this year",
+    "popular to do app things now works with chatgpt and claude",
+    "open source ai backers are organizing for a washington fight",
+    "openai codex now refuses to compose original music via midi notation and code",
+    "samsung moves smartthings api access behind paywall",
+    "rust 1 101"
   ]
 }
