@@ -1,5 +1,44 @@
 [
   {
+    "id": "f746abf84f11",
+    "title": "Ai tạo ra 'nữ đồng chí' robot công an đầu tiên của Việt Nam vừa bàn giao tại Ninh Bình?",
+    "url": "https://genk.vn/ai-tao-ra-nu-dong-chi-robot-cong-an-dau-tien-cua-viet-nam-vua-ban-giao-tai-ninh-binh-165261224064148278.chn",
+    "source": "genk-ai",
+    "sourceName": "Genk AI",
+    "sourceTier": "press",
+    "attribution": "Theo Genk.vn",
+    "publishedAt": "2026-12-24T01:41:00.000Z",
+    "fetchedAt": "2026-12-24T06:08:45.705Z",
+    "excerpt": "Đằng sau dòng robot này là một doanh nghiệp công nghệ do tiến sĩ của một trường đại học tại Hà Nội sáng lập.",
+    "lang": "vi",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "f746abf84f11"
+  },
+  {
+    "id": "fa035a94507e",
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "source": "techcrunch-ai",
+    "sourceName": "TechCrunch AI",
+    "sourceTier": "press",
+    "publishedAt": "2026-12-23T22:19:38.000Z",
+    "fetchedAt": "2026-12-24T06:08:45.705Z",
+    "excerpt": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [
+      "chinh-sach"
+    ],
+    "clusterId": "fa035a94507e"
+  },
+  {
     "id": "7961b417b7e5",
     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
     "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
@@ -36,6 +75,44 @@
     "companies": [],
     "topics": [],
     "clusterId": "15e02a7a9121"
+  },
+  {
+    "id": "c5422d67a938",
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "source": "techcrunch-ai",
+    "sourceName": "TechCrunch AI",
+    "sourceTier": "press",
+    "publishedAt": "2026-12-23T18:12:10.000Z",
+    "fetchedAt": "2026-12-24T06:08:45.705Z",
+    "excerpt": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [
+      "chinh-sach"
+    ],
+    "clusterId": "c5422d67a938"
+  },
+  {
+    "id": "2e81f23ff368",
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-23T17:46:50.000Z",
+    "fetchedAt": "2026-12-24T06:08:45.705Z",
+    "excerpt": "395 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "2e81f23ff368"
   },
   {
     "id": "a7524814d28b",
@@ -396,6 +473,26 @@
     ],
     "topics": [],
     "clusterId": "47c8b3394061"
+  },
+  {
+    "id": "11af01232ac1",
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "openai-news",
+    "sourceName": "OpenAI News",
+    "sourceTier": "official",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "fetchedAt": "2026-12-24T06:08:45.705Z",
+    "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "openai"
+    ],
+    "topics": [],
+    "clusterId": "11af01232ac1"
   },
   {
     "id": "b25022c8760d",

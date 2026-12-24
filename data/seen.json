@@ -230,7 +230,12 @@
     "https://notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
     "https://github.com/minimaxir/hacker-news-undocumented",
     "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-    "https://bitblueten.de/posts/2026-01-24-github-ipv6"
+    "https://bitblueten.de/posts/2026-01-24-github-ipv6",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+    "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+    "https://genk.vn/ai-tao-ra-nu-dong-chi-robot-cong-an-dau-tien-cua-viet-nam-vua-ban-giao-tai-ninh-binh-165261224064148278.chn",
+    "https://adriankrebs.ch/hn-lab-sentiment"
   ],
   "titles": [
     "joint statement from anthropic and openai on recent advances in cryptography",
@@ -463,6 +468,11 @@
     "claude 5 6 kills guaranteed json outputs and bills you when it fails",
     "undocumented hacker news features",
     "microsoft s 1 4b buildings",
-    "using github from ipv6 only hosts"
+    "using github from ipv6 only hosts",
+    "a sonnet for another machine",
+    "sam altman proposes a new federal agency says ai safety requires the attention of the federal government",
+    "palo alto networks to acquire terra security to tackle ai security threats",
+    "ai tạo ra nữ đồng chí robot công an đầu tiên của việt nam vừa bàn giao tại ninh bình",
+    "show hn tracking hn sentiment on ai labs and their models"
   ]
 }
