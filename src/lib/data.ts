@@ -104,3 +104,14 @@ export function groupByDay(stories: Story[]): { day: string; label: string; stor
   }
   return out;
 }
+
+// Lần lấy tin gần nhất (để hiện "Cập nhật lúc ...").
+export function lastUpdated(): string | null {
+  let max: string | null = null;
+  for (const i of allItems()) if (!max || i.fetchedAt > max) max = i.fetchedAt;
+  return max;
+}
+
+export function storyCompanies(s: Story): string[] {
+  return [...new Set([s.main, ...s.others].flatMap((i) => i.companies))];
+}

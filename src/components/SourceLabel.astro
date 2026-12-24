@@ -1,0 +1,14 @@
+---
+// Tên nguồn đặt trên tiêu đề, kiểu Techmeme.
+import type { NewsItem } from "../../lib/types.ts";
+interface Props {
+  item: NewsItem;
+}
+const { item } = Astro.props;
+---
+<p class="flex items-center gap-1.5 text-xs font-semibold text-slate-500 dark:text-slate-400">
+  <span class:list={["h-1.5 w-1.5 rounded-full", item.sourceTier === "official" ? "bg-emerald-500" : item.sourceTier === "community" ? "bg-orange-400" : "bg-sky-500"]}></span>
+  <span class="text-slate-800 dark:text-slate-200">{item.sourceName}</span>
+  {item.sourceTier === "official" && <span class="font-medium text-emerald-700 dark:text-emerald-400">· Nguồn chính thức</span>}
+  {item.attribution && <span class="font-normal italic">· {item.attribution}</span>}
+</p>

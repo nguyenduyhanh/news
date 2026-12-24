@@ -1,0 +1,18 @@
+---
+// "Cũng đưa tin: A, B" như dòng More của Techmeme.
+import type { NewsItem } from "../../lib/types.ts";
+interface Props {
+  others: NewsItem[];
+}
+const { others } = Astro.props;
+---
+{others.length > 0 && (
+  <p class="mt-2 text-[13px] leading-relaxed text-slate-500 dark:text-slate-400">
+    <span class="font-semibold text-amber-700 dark:text-amber-400">Cũng đưa tin:</span>{" "}
+    {others.map((o, i) => (
+      <>
+        <a href={o.url} target="_blank" rel="noopener noreferrer" title={o.title} class="font-medium text-slate-700 underline decoration-slate-300 underline-offset-2 hover:decoration-slate-700 dark:text-slate-300 dark:decoration-slate-600">{o.sourceName}</a>{i < others.length - 1 ? ", " : ""}
+      </>
+    ))}
+  </p>
+)}

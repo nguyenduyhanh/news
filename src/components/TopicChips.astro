@@ -1,0 +1,23 @@
+---
+// Hàng "Chủ đề nổi bật" dưới menu (kiểu Tuổi Trẻ).
+import { companies, topics } from "../../config/tags.ts";
+import { allItems } from "../lib/data.ts";
+
+const items = allItems();
+const count = (pred: (i: (typeof items)[number]) => boolean) => items.filter(pred).length;
+const chips = [
+  ...Object.entries(companies).map(([id, c]) => ({ href: `/cong-ty/${id}`, label: c.name, n: count((i) => i.companies.includes(id)) })),
+  ...Object.entries(topics).map(([id, t]) => ({ href: `/chu-de/${id}`, label: t.name, n: count((i) => i.topics.includes(id)) })),
+]
+  .filter((c) => c.n > 0)
+  .sort((a, b) => b.n - a.n)
+  .slice(0, 10);
+---
+{chips.length > 0 && (
+  <div class="no-scrollbar -mx-4 flex items-center gap-2 overflow-x-auto px-4 pb-1">
+    <span class="shrink-0 text-xs font-bold uppercase tracking-wider text-slate-400">Chủ đề nổi bật</span>
+    {chips.map((c) => (
+      <a href={c.href} class="shrink-0 rounded-full border border-slate-200 px-3 py-1 text-sm font-medium text-slate-700 hover:border-slate-900 hover:text-slate-900 dark:border-slate-700 dark:text-slate-300 dark:hover:border-white dark:hover:text-white">{c.label}</a>
+    ))}
+  </div>
+)}

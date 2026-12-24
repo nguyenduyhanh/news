@@ -1,15 +1,25 @@
 ---
 import Base from "../layouts/Base.astro";
 import LeadStory from "../components/LeadStory.astro";
+import TopHeadlines from "../components/TopHeadlines.astro";
+import TopicChips from "../components/TopicChips.astro";
 import Timeline from "../components/Timeline.astro";
-import Sidebar from "../components/Sidebar.astro";
-import { allItems, toStories } from "../lib/data.ts";
+import SectionBlock from "../components/SectionBlock.astro";
+import CompanyGrid from "../components/CompanyGrid.astro";
+import RankedList from "../components/RankedList.astro";
+import SourceList from "../components/SourceList.astro";
+import { sections } from "../../config/taxonomy.ts";
+import { allItems, toStories, itemsInCategory, type Story } from "../lib/data.ts";
 
 const stories = toStories(allItems());
+const used = new Set<string>();
+const mark = (list: Story[]) => (list.forEach((s) => used.add(s.main.id)), list);
+const fresh = (list: Story[]) => list.filter((s) => !used.has(s.main.id));
+
 // Tin chính: sự kiện trong 48 giờ có nhiều nguồn nhất, ưu tiên nguồn chính thức, rồi mới nhất.
-const since = new Date(Date.now() - 48 * 60 * 60 * 1000).toISOString();
+const since48 = new Date(Date.now() - 48 * 60 * 60 * 1000).toISOString();
 const ranked = [...stories]
-  .filter((s) => s.main.publishedAt >= since)
+  .filter((s) => s.main.publishedAt >= since48)
   .sort(
     (a, b) =>
       b.others.length - a.others.length ||
@@ -17,7 +27,25 @@ const ranked = [...stories]
       b.main.publishedAt.localeCompare(a.main.publishedAt),
   );
 const lead = ranked[0] ?? stories[0];
-const feed = stories.filter((s) => s !== lead).slice(0, 40);
+if (lead) used.add(lead.main.id);
+const topLatest = mark(fresh(stories).slice(0, 5));
+const since7 = new Date(Date.now() - 7 * 24 * 60 * 60 * 1000).toISOString();
+const popular = stories
+  .filter((s) => s.others.length > 0 && s.main.publishedAt >= since7)
+  .sort((a, b) => b.others.length - a.others.length)
+  .slice(0, 5);
+
+const accents: Record<string, string> = { ai: "bg-violet-500", "lap-trinh": "bg-emerald-500" };
+const blocks = Object.entries(sections).flatMap(([sid, s]) =>
+  Object.entries(s.categories).map(([cid, c]) => ({
+    title: c.name,
+    description: c.description,
+    href: `/${sid}/${cid}`,
+    accent: accents[cid] ?? "bg-sky-500",
+    stories: mark(fresh(toStories(itemsInCategory(sid, cid))).slice(0, 5)),
+  })),
+);
+const feed = fresh(stories).slice(0, 25);
 ---
 <Base title="News" rss="/rss.xml">
   {!lead && (
@@ -27,18 +55,32 @@ const feed = stories.filter((s) => s !== lead).slice(0, 40);
   )}
   {lead && (
     <>
-      <section class="border-b border-slate-200 pb-10 dark:border-slate-800">
-        <LeadStory story={lead} />
+      <TopicChips />
+      <section class="mt-6 grid gap-10 border-b border-slate-200 pb-10 lg:grid-cols-12 dark:border-slate-800">
+        <div class="lg:col-span-8"><LeadStory story={lead} /></div>
+        <aside class="lg:col-span-4"><TopHeadlines latest={topLatest} popular={popular} /></aside>
       </section>
-      <div class="mt-8 grid gap-12 lg:grid-cols-12">
+
+      <div class="mt-12 space-y-14">
+        {blocks.map((b) => <SectionBlock {...b} />)}
+      </div>
+
+      <div class="mt-14 grid gap-12 border-t border-slate-200 pt-10 lg:grid-cols-12 dark:border-slate-800">
         <section class="lg:col-span-8">
           <h2 class="mb-4 text-2xl font-extrabold tracking-tight">Dòng tin mới</h2>
           <Timeline stories={feed} />
           <p class="mt-2 text-center"><a href="/cong-nghe" class="inline-block rounded-full bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white hover:bg-slate-700 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200">Xem tất cả tin Công nghệ</a></p>
         </section>
         <aside class="lg:col-span-4">
-          <div class="lg:sticky lg:top-28"><Sidebar exclude={[lead.main.id, ...feed.map((s) => s.main.id)]} /></div>
+          <div class="space-y-10 lg:sticky lg:top-20">
+            <RankedList title="Nhiều nguồn đưa tin" stories={popular} note={(s) => `${s.others.length + 1} nguồn · ${s.main.sourceName}`} />
+            <SourceList />
+          </div>
         </aside>
+      </div>
+
+      <div class="mt-14 border-t border-slate-200 pt-10 dark:border-slate-800">
+        <CompanyGrid />
       </div>
     </>
   )}
