@@ -1,5 +1,189 @@
 [
   {
+    "id": "c0a3720a89ed",
+    "title": "Meta Glasses Banned in the Netherlands",
+    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-24T11:45:46.000Z",
+    "fetchedAt": "2026-12-24T13:55:55.330Z",
+    "excerpt": "281 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": null,
+    "extraCategories": [],
+    "companies": [
+      "meta"
+    ],
+    "topics": [],
+    "clusterId": "c0a3720a89ed"
+  },
+  {
+    "id": "07f44f5b445d",
+    "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+    "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-24T11:35:41.000Z",
+    "fetchedAt": "2026-12-24T13:55:55.330Z",
+    "excerpt": "458 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": null,
+    "extraCategories": [],
+    "companies": [
+      "meta"
+    ],
+    "topics": [],
+    "clusterId": "07f44f5b445d"
+  },
+  {
+    "id": "d259095bd86a",
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-24T11:33:09.000Z",
+    "fetchedAt": "2026-12-24T13:55:55.330Z",
+    "excerpt": "320 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [],
+    "clusterId": "d259095bd86a"
+  },
+  {
+    "id": "0512a3b8980f",
+    "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+    "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-24T11:23:22.000Z",
+    "fetchedAt": "2026-12-24T13:55:55.330Z",
+    "excerpt": "174 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": null,
+    "extraCategories": [],
+    "companies": [
+      "meta"
+    ],
+    "topics": [],
+    "clusterId": "0512a3b8980f"
+  },
+  {
+    "id": "8e471a1983ad",
+    "title": "Google Dịch mất 1,34 tỷ lượt truy cập vì AI",
+    "url": "https://genk.vn/google-dich-mat-134-ty-luot-truy-cap-vi-ai-165261224175000479.chn",
+    "source": "genk-ai",
+    "sourceName": "Genk AI",
+    "sourceTier": "press",
+    "attribution": "Theo Genk.vn",
+    "publishedAt": "2026-12-24T11:02:00.000Z",
+    "fetchedAt": "2026-12-24T13:55:55.330Z",
+    "excerpt": "Nhiều công cụ quen thuộc để dịch, tạo ảnh và học tập đang vắng khách hơn trên web, nhưng con số này chưa nói hết câu chuyện.",
+    "lang": "vi",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "google"
+    ],
+    "topics": [],
+    "clusterId": "8e471a1983ad"
+  },
+  {
+    "id": "20c1ebafc5f1",
+    "title": "Người Việt chi gần 950 tỷ đồng cho ứng dụng AI, ai đang thu nhiều nhất?",
+    "url": "https://genk.vn/nguoi-viet-chi-gan-950-ty-dong-cho-ung-dung-ai-ai-dang-thu-nhieu-nhat-165261224122158805.chn",
+    "source": "genk-ai",
+    "sourceName": "Genk AI",
+    "sourceTier": "press",
+    "attribution": "Theo Genk.vn",
+    "publishedAt": "2026-12-24T10:21:00.000Z",
+    "fetchedAt": "2026-12-24T13:55:55.330Z",
+    "excerpt": "Tiền trả cho các ứng dụng AI tăng nhanh hơn hẳn lượt tải, nhưng ứng dụng được cài nhiều chưa chắc kiếm được nhiều.",
+    "lang": "vi",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "20c1ebafc5f1"
+  },
+  {
+    "id": "0a1c79c8edc7",
+    "title": "Trung Quốc chuyển hướng mua hơn 2 triệu chip AI Intel  sau khi NVIDIA tạm ngừng giao hàng",
+    "url": "https://genk.vn/trung-quoc-chuyen-huong-mua-hon-2-trieu-chip-ai-intel-sau-khi-nvidia-tam-ngung-giao-hang-165261224142630632.chn",
+    "source": "genk-ai",
+    "sourceName": "Genk AI",
+    "sourceTier": "press",
+    "attribution": "Theo Genk.vn",
+    "publishedAt": "2026-12-24T07:57:00.000Z",
+    "fetchedAt": "2026-12-24T13:55:55.330Z",
+    "excerpt": "Tencent, Alibaba và ByteDance vừa cam kết mua hơn 2 triệu chip AI Crescent Island của Intel với tổng giá trị vượt 20 tỷ USD, trong bối cảnh NVIDIA phải tạm ngừng giao hàng sang Trung Quốc.",
+    "lang": "vi",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [],
+    "clusterId": "0a1c79c8edc7"
+  },
+  {
+    "id": "ff513f94f7b6",
+    "title": "Ra mắt chiếc điện thoại giá 2,5 triệu đồng chỉ có 6 ứng dụng, muốn dùng thêm phải tự lập trình bằng AI",
+    "url": "https://genk.vn/ra-mat-chiec-dien-thoai-gia-25-trieu-dong-chi-co-6-ung-dung-muon-dung-them-phai-tu-lap-trinh-bang-ai-165261224143633012.chn",
+    "source": "genk-ai",
+    "sourceName": "Genk AI",
+    "sourceTier": "press",
+    "attribution": "Theo Genk.vn",
+    "publishedAt": "2026-12-24T07:51:00.000Z",
+    "fetchedAt": "2026-12-24T13:55:55.330Z",
+    "excerpt": "Violet Phone chạy hệ điều hành mã nguồn mở, cho phép người dùng tự tạo ứng dụng bằng AI, nhưng thậm chí không hỗ trợ gọi điện hay nhắn tin thông thường.",
+    "lang": "vi",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [
+      "lap-trinh"
+    ],
+    "companies": [],
+    "topics": [
+      "model-moi",
+      "cong-cu-dev"
+    ],
+    "clusterId": "ff513f94f7b6"
+  },
+  {
+    "id": "2f9e5ccb3049",
+    "title": "Dân công nghệ Silicon Valley thuê cả... phù thủy, thầy bói để tìm lợi thế trong cuộc đua AI",
+    "url": "https://genk.vn/dan-cong-nghe-silicon-valley-thue-ca-phu-thuy-thay-boi-de-tim-loi-the-trong-cuoc-dua-ai-165261224143543976.chn",
+    "source": "genk-ai",
+    "sourceName": "Genk AI",
+    "sourceTier": "press",
+    "attribution": "Theo Genk.vn",
+    "publishedAt": "2026-12-24T07:35:00.000Z",
+    "fetchedAt": "2026-12-24T13:55:55.330Z",
+    "excerpt": "AI chưa chắc giúp bạn dự đoán được tương lai, nhưng ở Silicon Valley, một số người đang tìm đến cả thầy chiêm tinh và phù thủy để làm điều đó.",
+    "lang": "vi",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "2f9e5ccb3049"
+  },
+  {
     "id": "f746abf84f11",
     "title": "Ai tạo ra 'nữ đồng chí' robot công an đầu tiên của Việt Nam vừa bàn giao tại Ninh Bình?",
     "url": "https://genk.vn/ai-tao-ra-nu-dong-chi-robot-cong-an-dau-tien-cua-viet-nam-vua-ban-giao-tai-ninh-binh-165261224064148278.chn",
@@ -37,6 +221,24 @@
       "chinh-sach"
     ],
     "clusterId": "fa035a94507e"
+  },
+  {
+    "id": "3ac06279d1ef",
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-23T19:56:25.000Z",
+    "fetchedAt": "2026-12-24T13:55:55.330Z",
+    "excerpt": "191 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "3ac06279d1ef"
   },
   {
     "id": "7961b417b7e5",
@@ -645,6 +847,26 @@
     ],
     "topics": [],
     "clusterId": "aeb6ccc70b9b"
+  },
+  {
+    "id": "a93cfa8b343c",
+    "title": "The PalmPilot was a software wonderland–no app store required",
+    "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-22T17:40:08.000Z",
+    "fetchedAt": "2026-12-24T13:55:55.330Z",
+    "excerpt": "210 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": null,
+    "extraCategories": [],
+    "companies": [],
+    "topics": [
+      "san-pham"
+    ],
+    "clusterId": "a93cfa8b343c"
   },
   {
     "id": "a69e19d160c2",
