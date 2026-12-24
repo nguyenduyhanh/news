@@ -1,5 +1,201 @@
 [
   {
+    "id": "f746abf84f11",
+    "title": "Ai tạo ra 'nữ đồng chí' robot công an đầu tiên của Việt Nam vừa bàn giao tại Ninh Bình?",
+    "url": "https://genk.vn/ai-tao-ra-nu-dong-chi-robot-cong-an-dau-tien-cua-viet-nam-vua-ban-giao-tai-ninh-binh-165261224064148278.chn",
+    "source": "genk-ai",
+    "sourceName": "Genk AI",
+    "sourceTier": "press",
+    "attribution": "Theo Genk.vn",
+    "publishedAt": "2026-12-24T01:41:00.000Z",
+    "fetchedAt": "2026-12-24T06:08:45.705Z",
+    "excerpt": "Đằng sau dòng robot này là một doanh nghiệp công nghệ do tiến sĩ của một trường đại học tại Hà Nội sáng lập.",
+    "lang": "vi",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "f746abf84f11"
+  },
+  {
+    "id": "fa035a94507e",
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "source": "techcrunch-ai",
+    "sourceName": "TechCrunch AI",
+    "sourceTier": "press",
+    "publishedAt": "2026-12-23T22:19:38.000Z",
+    "fetchedAt": "2026-12-24T06:08:45.705Z",
+    "excerpt": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [
+      "chinh-sach"
+    ],
+    "clusterId": "fa035a94507e"
+  },
+  {
+    "id": "7961b417b7e5",
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "source": "techcrunch-ai",
+    "sourceName": "TechCrunch AI",
+    "sourceTier": "press",
+    "publishedAt": "2026-12-23T18:51:10.000Z",
+    "fetchedAt": "2026-12-23T19:00:30.220Z",
+    "excerpt": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers…",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic"
+    ],
+    "topics": [],
+    "clusterId": "7961b417b7e5"
+  },
+  {
+    "id": "15e02a7a9121",
+    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+    "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+    "source": "ars-technica",
+    "sourceName": "Ars Technica",
+    "sourceTier": "press",
+    "publishedAt": "2026-12-23T18:30:32.000Z",
+    "fetchedAt": "2026-12-23T19:00:30.220Z",
+    "excerpt": "Without good prompts, AI writes too many words too quickly.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "15e02a7a9121"
+  },
+  {
+    "id": "c5422d67a938",
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "source": "techcrunch-ai",
+    "sourceName": "TechCrunch AI",
+    "sourceTier": "press",
+    "publishedAt": "2026-12-23T18:12:10.000Z",
+    "fetchedAt": "2026-12-24T06:08:45.705Z",
+    "excerpt": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [
+      "chinh-sach"
+    ],
+    "clusterId": "c5422d67a938"
+  },
+  {
+    "id": "2e81f23ff368",
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-23T17:46:50.000Z",
+    "fetchedAt": "2026-12-24T06:08:45.705Z",
+    "excerpt": "395 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "2e81f23ff368"
+  },
+  {
+    "id": "a7524814d28b",
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "source": "techcrunch-ai",
+    "sourceName": "TechCrunch AI",
+    "sourceTier": "press",
+    "publishedAt": "2026-12-23T16:43:29.000Z",
+    "fetchedAt": "2026-12-23T19:00:30.220Z",
+    "excerpt": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [
+      "chinh-sach"
+    ],
+    "clusterId": "a7524814d28b"
+  },
+  {
+    "id": "66afeb9eb35e",
+    "title": "Beating optimized CUDA with ordinary Rust",
+    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-23T16:29:20.000Z",
+    "fetchedAt": "2026-12-23T19:00:30.220Z",
+    "excerpt": "153 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "lap-trinh",
+    "extraCategories": [],
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [],
+    "clusterId": "66afeb9eb35e"
+  },
+  {
+    "id": "00c6b5b8fed3",
+    "title": "US AI regulations, from principles to (a lack of) actions",
+    "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+    "source": "ars-technica",
+    "sourceName": "Ars Technica",
+    "sourceTier": "press",
+    "publishedAt": "2026-12-23T16:01:07.000Z",
+    "fetchedAt": "2026-12-23T19:00:30.220Z",
+    "excerpt": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [
+      "chinh-sach"
+    ],
+    "clusterId": "00c6b5b8fed3"
+  },
+  {
+    "id": "db13ea7c4d41",
+    "title": "Anthropic tuyên bố huấn luyện xong AI xịn hơn Opus 5.6, nhưng cấm nhân viên dùng vào một việc",
+    "url": "https://genk.vn/anthropic-tuyen-bo-huan-luyen-xong-ai-xin-hon-opus-56-nhung-cam-nhan-vien-dung-vao-mot-viec-165261223215519497.chn",
+    "source": "genk-ai",
+    "sourceName": "Genk AI",
+    "sourceTier": "press",
+    "attribution": "Theo Genk.vn",
+    "publishedAt": "2026-12-23T15:23:00.000Z",
+    "fetchedAt": "2026-12-23T19:00:30.220Z",
+    "excerpt": "Tin đồn 'đi trước hai thế hệ' đang lan nhanh trên mạng, còn báo cáo gốc của Anthropic lại kể một câu chuyện khác.",
+    "lang": "vi",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic"
+    ],
+    "topics": [],
+    "clusterId": "db13ea7c4d41"
+  },
+  {
     "id": "fdfe33f0c4b2",
     "title": "DeepSeek vừa nói mình huấn luyện AI bằng cả chip Huawei lẫn Nvidia: Trung Quốc đã bớt phụ thuộc Mỹ?",
     "url": "https://genk.vn/deepseek-vua-noi-minh-huan-luyen-ai-bang-ca-chip-huawei-lan-nvidia-trung-quoc-da-bot-phu-thuoc-my-16526121717170497.chn",
@@ -19,6 +215,66 @@
     ],
     "topics": [],
     "clusterId": "fdfe33f0c4b2"
+  },
+  {
+    "id": "caf11fb46704",
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "url": "https://github.com/erfanzar/inferrex",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-23T13:43:24.000Z",
+    "fetchedAt": "2026-12-23T19:00:30.220Z",
+    "excerpt": "242 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [
+      "lap-trinh"
+    ],
+    "companies": [],
+    "topics": [],
+    "clusterId": "caf11fb46704"
+  },
+  {
+    "id": "a1fa4feb96a2",
+    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-23T13:19:20.000Z",
+    "fetchedAt": "2026-12-23T19:00:30.220Z",
+    "excerpt": "522 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic"
+    ],
+    "topics": [],
+    "clusterId": "a1fa4feb96a2"
+  },
+  {
+    "id": "d42adcb803fc",
+    "title": "Undocumented Hacker News Features",
+    "url": "https://github.com/minimaxir/hacker-news-undocumented",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-23T13:18:34.000Z",
+    "fetchedAt": "2026-12-23T19:00:30.220Z",
+    "excerpt": "418 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": null,
+    "extraCategories": [],
+    "companies": [],
+    "topics": [
+      "san-pham"
+    ],
+    "clusterId": "d42adcb803fc"
   },
   {
     "id": "87fb72a10355",
@@ -60,6 +316,44 @@
     ],
     "topics": [],
     "clusterId": "fdface3c9466"
+  },
+  {
+    "id": "ba04b61c7fea",
+    "title": "Microsoft's 1.4B Buildings",
+    "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-23T07:44:01.000Z",
+    "fetchedAt": "2026-12-23T19:00:30.220Z",
+    "excerpt": "182 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": null,
+    "extraCategories": [],
+    "companies": [
+      "microsoft"
+    ],
+    "topics": [],
+    "clusterId": "ba04b61c7fea"
+  },
+  {
+    "id": "e27706d9d043",
+    "title": "Using GitHub from IPv6-only hosts",
+    "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-23T07:02:00.000Z",
+    "fetchedAt": "2026-12-23T19:00:30.220Z",
+    "excerpt": "158 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "lap-trinh",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "e27706d9d043"
   },
   {
     "id": "f73cadd1f18e",
@@ -159,6 +453,46 @@
     "companies": [],
     "topics": [],
     "clusterId": "f393e6e21a92"
+  },
+  {
+    "id": "47c8b3394061",
+    "title": "Animating worlds",
+    "url": "https://openai.com/index/animating-worlds",
+    "source": "openai-news",
+    "sourceName": "OpenAI News",
+    "sourceTier": "official",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T19:00:30.220Z",
+    "excerpt": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "openai"
+    ],
+    "topics": [],
+    "clusterId": "47c8b3394061"
+  },
+  {
+    "id": "11af01232ac1",
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "openai-news",
+    "sourceName": "OpenAI News",
+    "sourceTier": "official",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "fetchedAt": "2026-12-24T06:08:45.705Z",
+    "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "openai"
+    ],
+    "topics": [],
+    "clusterId": "11af01232ac1"
   },
   {
     "id": "b25022c8760d",
