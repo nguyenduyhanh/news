@@ -1,16 +1,13 @@
-@import "@fontsource-variable/newsreader";
-@import "@fontsource/be-vietnam-pro/400.css";
-@import "@fontsource/be-vietnam-pro/500.css";
-@import "@fontsource/be-vietnam-pro/600.css";
-@import "@fontsource/be-vietnam-pro/700.css";
-@import "@fontsource/be-vietnam-pro/800.css";
+/* Font giống VnExpress: tiêu đề Merriweather (giấy phép SIL OFL, có đủ dấu tiếng Việt),
+   chữ thường Arial (font có sẵn trên máy người đọc, không cần tải). */
+@import "@fontsource-variable/merriweather";
 @import "tailwindcss";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --font-serif: "Newsreader Variable", "Newsreader", Georgia, "Times New Roman", serif;
-  --font-sans: "Be Vietnam Pro", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Merriweather Variable", "Merriweather", Georgia, "Times New Roman", serif;
+  --font-sans: Arial, "Helvetica Neue", Helvetica, "Liberation Sans", Roboto, sans-serif;
 }
 
 html {
