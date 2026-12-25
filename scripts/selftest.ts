@@ -7,6 +7,7 @@ import { classify } from "./tag.ts";
 import { jaccard } from "./dedupe.ts";
 import { hasKeyword } from "../lib/match.ts";
 import type { SourceDef } from "../config/sources.ts";
+import { safeImageUrl, metaImage, snippetLimit } from "./images.ts";
 
 const generic: SourceDef = {
   id: "test", name: "Test", type: "rss", url: "https://example.com/feed", enabled: true,
@@ -63,5 +64,24 @@ assert.equal(c3.relevant, false);
 // Bỏ trùng sự kiện
 assert.ok(jaccard("OpenAI launches GPT-6 model", "OpenAI launches GPT-6 model today") >= 0.6);
 assert.ok(jaccard("OpenAI launches GPT-6", "Rust compiler update") < 0.2);
+
+// Ảnh: RSS media, og:image, lọc địa chỉ xấu
+const mrss = `<?xml version="1.0"?><rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>T</title>
+<item><title>With image</title><link>https://example.com/i</link><media:content url="https://cdn.example.com/a.jpg" medium="image"/></item>
+<item><title>Img in desc</title><link>https://example.com/j</link><description>&lt;img src="//cdn.example.com/b.jpg"&gt; text</description></item>
+</channel></rss>`;
+const mi = await parseRss(mrss);
+assert.equal(mi[0].image, "https://cdn.example.com/a.jpg");
+assert.equal(mi[1].image, "https://cdn.example.com/b.jpg");
+assert.equal(metaImage(`<head><meta property="og:image" content="/og.png"></head>`, "https://site.com/post"), "https://site.com/og.png");
+assert.equal(safeImageUrl("data:image/png;base64,xx"), null);
+assert.equal(metaImage(`<head><meta name="robots" content="index, max-image-preview:none"><meta property="og:image" content="/og.png"></head>`, "https://site.com/p"), null);
+assert.equal(safeImageUrl("https://x.com/silicon-valley.jpg"), "https://x.com/silicon-valley.jpg");
+assert.equal(safeImageUrl("https://x.com/logo.svg"), null);
+assert.equal(safeImageUrl("http://x.com/p.jpg"), "https://x.com/p.jpg");
+
+assert.equal(snippetLimit("index, nosnippet"), 0);
+assert.equal(snippetLimit("max-snippet:50, max-image-preview:large"), 50);
+assert.equal(snippetLimit("index, follow"), -1);
 
 console.log("Tất cả kiểm tra đều qua.");

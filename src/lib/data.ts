@@ -2,8 +2,31 @@
 import type { NewsItem } from "../../lib/types.ts";
 import { sections } from "../../config/taxonomy.ts";
 import { companies, topics } from "../../config/tags.ts";
+import { sources, showsExcerpt, showsImages } from "../../config/sources.ts";
 
 const files = import.meta.glob<{ default: NewsItem[] }>("../../data/items/*.json", { eager: true });
+// Ảnh do nguồn công bố, theo id tin ("" = không có hoặc nguồn không cho hiện).
+const imageFiles = import.meta.glob<{ default: Record<string, string> }>("../../data/images.json", { eager: true });
+const images: Record<string, string> = Object.values(imageFiles)[0]?.default ?? {};
+// Giới hạn trích đoạn trang gốc cho phép (thẻ robots nosnippet / max-snippet), theo id tin.
+const snippetFiles = import.meta.glob<{ default: Record<string, number> }>("../../data/snippets.json", { eager: true });
+const snippets: Record<string, number> = Object.values(snippetFiles)[0]?.default ?? {};
+const noExcerptSources = new Set(sources.filter((s) => !showsExcerpt(s)).map((s) => s.id));
+const noImageSources = new Set(sources.filter((s) => !showsImages(s)).map((s) => s.id));
+
+// Trích đoạn ngắn: tối đa 160 ký tự (như đoạn mô tả của Google News), và không dài hơn mức trang gốc cho phép.
+export const EXCERPT_MAX = 160;
+function shortExcerpt(item: NewsItem): string {
+  if (noExcerptSources.has(item.source)) return "";
+  const limit = snippets[item.id];
+  const max = typeof limit === "number" && limit >= 0 ? Math.min(limit, EXCERPT_MAX) : EXCERPT_MAX;
+  if (max === 0) return "";
+  const text = item.excerpt.replace(/…$/, "");
+  if (text.length <= max) return item.excerpt;
+  const cut = text.slice(0, max);
+  const sp = cut.lastIndexOf(" ");
+  return (sp > max * 0.6 ? cut.slice(0, sp) : cut).replace(/[\s,.;:–-]+$/, "") + "…";
+}
 
 // Chỉ dùng vài tháng gần nhất để trang nhẹ.
 const MONTHS_TO_SHOW = 3;
@@ -12,6 +35,11 @@ export function allItems(): NewsItem[] {
   const keys = Object.keys(files).sort().slice(-MONTHS_TO_SHOW);
   return keys
     .flatMap((k) => files[k].default)
+    .map((i) => ({
+      ...i,
+      excerpt: shortExcerpt(i),
+      ...(images[i.id] && !noImageSources.has(i.source) ? { image: images[i.id] } : {}),
+    }))
     .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 }
 

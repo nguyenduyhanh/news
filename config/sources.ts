@@ -36,6 +36,10 @@ export interface SourceDef {
   selector?: HtmlSelector;
   // Chỉ cho hn-api: điểm tối thiểu.
   minScore?: number;
+  // Hiện ảnh xem trước của nguồn không. Mặc định: có, trừ báo Việt Nam (xem showsImages).
+  images?: boolean;
+  // Hiện trích đoạn không. Mặc định: có, trừ báo Việt Nam (xem showsExcerpt).
+  excerpt?: boolean;
   note?: string;
 }
 
@@ -193,3 +197,18 @@ export const sources: SourceDef[] = [
     requireKeyword: true,
   },
 ];
+
+// Báo Việt Nam (tiếng Việt, loại "press"): mặc định chỉ hiện tiêu đề và link, không trích đoạn,
+// không ảnh, vì Nghị định 174/2026/NĐ-CP phạt việc đăng lại tác phẩm báo chí khi chưa được đồng ý,
+// còn chia sẻ link đơn thuần thì không. Chỉ đặt excerpt/images: true khi đã có thỏa thuận với tòa soạn.
+function isVietnamesePress(s: SourceDef): boolean {
+  return s.lang === "vi" && s.tier === "press";
+}
+
+export function showsExcerpt(s: SourceDef): boolean {
+  return s.excerpt ?? !isVietnamesePress(s);
+}
+
+export function showsImages(s: SourceDef): boolean {
+  return s.images ?? !isVietnamesePress(s);
+}

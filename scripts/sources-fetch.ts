@@ -2,6 +2,7 @@
 import Parser from "rss-parser";
 import * as cheerio from "cheerio";
 import type { SourceDef } from "../config/sources.ts";
+import { rssImage } from "./images.ts";
 
 export interface RawItem {
   title: string;
@@ -9,6 +10,7 @@ export interface RawItem {
   publishedAt?: string;
   excerpt?: string;
   rssCategories?: string[];
+  image?: string; // địa chỉ ảnh do nguồn đưa trong RSS
 }
 
 const USER_AGENT = "news-bot/0.1 (+https://github.com/nguyenduyhanh/news)";
@@ -23,7 +25,16 @@ async function get(url: string, accept: string): Promise<string> {
   return res.text();
 }
 
-const parser = new Parser();
+const parser = new Parser({
+  customFields: {
+    item: [
+      ["media:content", "mediaContent", { keepArray: true }],
+      ["media:thumbnail", "mediaThumbnail", { keepArray: true }],
+      ["content:encoded", "contentEncoded"],
+      ["description", "description"],
+    ],
+  },
+});
 
 export async function fetchRss(source: SourceDef): Promise<RawItem[]> {
   const xml = await get(source.url, "application/rss+xml, application/atom+xml, application/xml, text/xml");
@@ -40,6 +51,7 @@ export async function parseRss(xml: string): Promise<RawItem[]> {
       publishedAt: it.isoDate ?? it.pubDate,
       excerpt: it.contentSnippet ?? it.summary ?? it.content ?? "",
       rssCategories: (it.categories ?? []).map(String),
+      image: rssImage(it, it.link) ?? undefined,
     }));
 }
 

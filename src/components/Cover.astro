@@ -1,0 +1,49 @@
+---
+// Ảnh của tin: dùng ảnh do chính nguồn công bố (không lưu lại, ghi nguồn), nếu không có
+// hoặc ảnh lỗi thì hiện ảnh bìa tự tạo nằm bên dưới.
+import type { NewsItem } from "../../lib/types.ts";
+import { coverFor, imageCredit } from "../lib/visual.ts";
+
+interface Props {
+  item: NewsItem;
+  size?: "lg" | "md" | "sm";
+}
+const { item, size = "md" } = Astro.props;
+const c = coverFor(item);
+const labelSize = { lg: "text-4xl", md: "text-2xl", sm: "text-sm" }[size];
+const credit = imageCredit(item);
+---
+<div
+  class:list={[
+    "cover-pattern relative flex h-full w-full items-end overflow-hidden bg-gradient-to-br",
+    c.gradient,
+    c.text,
+    size === "sm" ? "p-2" : "p-4 md:p-5",
+  ]}
+>
+  <span aria-hidden="true" class:list={["relative z-10 font-extrabold leading-none tracking-tight drop-shadow-sm", labelSize]}>{c.label}</span>
+  {item.image && (
+    <figure class="cover-photo absolute inset-0 z-20 m-0 opacity-0 transition-opacity duration-300">
+      <img
+        src={item.image}
+        alt=""
+        loading={size === "lg" ? "eager" : "lazy"}
+        decoding="async"
+        referrerpolicy="no-referrer"
+        class="h-full w-full object-cover object-[center_30%]"
+        onload="this.closest('.cover-photo').classList.remove('opacity-0')"
+        onerror="this.closest('.cover-photo').remove()"
+      />
+      {size !== "sm" && (
+        <figcaption class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/60 to-transparent px-3 pb-1.5 pt-6 text-[11px] text-white/90">
+          Ảnh: {credit}
+        </figcaption>
+      )}
+    </figure>
+  )}
+  {size !== "sm" && (
+    <span class="absolute right-3 top-3 z-30 rounded-full bg-black/40 px-2.5 py-1 text-[11px] font-medium text-white backdrop-blur-sm">
+      {item.sourceName}
+    </span>
+  )}
+</div>

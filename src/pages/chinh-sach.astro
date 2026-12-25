@@ -1,0 +1,59 @@
+---
+import Base from "../layouts/Base.astro";
+import PageHeader from "../components/PageHeader.astro";
+import { sources } from "../../config/sources.ts";
+
+const active = sources.filter((s) => s.enabled);
+const ISSUES = "https://github.com/nguyenduyhanh/news/issues";
+---
+<Base title="Chính sách và bản quyền" description="Trang này lấy tin thế nào, tôn trọng bản quyền ra sao và cách yêu cầu gỡ nội dung.">
+  <PageHeader title="Chính sách và bản quyền" description="Trang này gom tin tự động để bạn đọc tìm nhanh, rồi dẫn bạn về đọc bài ở trang gốc." />
+  <article class="policy mt-8 max-w-3xl space-y-8 text-[1.02rem] leading-relaxed text-slate-700 dark:text-slate-300">
+    <section>
+      <h2>Trang này hiển thị gì</h2>
+      <ul>
+        <li>Chỉ tiêu đề, một đoạn trích ngắn (tối đa 160 ký tự, riêng báo Việt Nam thì không trích) và link về bài gốc. Không chép, không dịch, không viết lại toàn bộ bài.</li>
+        <li>Mỗi tin ghi rõ tên nguồn. Bấm vào tin là mở bài ở trang gốc, nên lượt đọc thuộc về trang gốc.</li>
+        <li>Tin được lấy và gắn nhãn tự động bằng máy, có thể sai. Trang không biên tập lại nội dung của nguồn.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Tôn trọng lựa chọn của trang gốc</h2>
+      <ul>
+        <li>Chỉ lấy tin từ nguồn công khai: RSS do chính nguồn phát hành, trang tin công khai và API công khai của Hacker News.</li>
+        <li>Làm theo thẻ robots mà Google cũng làm theo: bài có <code>nosnippet</code> thì không hiện đoạn trích, có <code>max-snippet</code> thì trích không dài hơn mức đó, có <code>max-image-preview:none</code> hoặc <code>noimageindex</code> thì không hiện ảnh.</li>
+        <li>Với báo Việt Nam, trang chỉ hiện tiêu đề và link về bài gốc, không trích đoạn và không dùng ảnh, trừ khi đã có thỏa thuận với tòa soạn.</li>
+        <li>Nguồn nào yêu cầu, trang có thể chỉ hiện tiêu đề và link, hoặc ngừng lấy tin hẳn.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Ảnh</h2>
+      <ul>
+        <li>Chỉ dùng ảnh xem trước do chính trang gốc công bố để chia sẻ (ảnh trong RSS hoặc thẻ <code>og:image</code>).</li>
+        <li>Ảnh hiện trực tiếp từ máy chủ của trang gốc, không tải về, không lưu, không chỉnh sửa, và có ghi nguồn.</li>
+        <li>Bản quyền ảnh thuộc về trang gốc và tác giả. Không có ảnh thì trang dùng hình minh họa tự tạo.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Yêu cầu gỡ nội dung</h2>
+      <p>Nếu bạn là chủ sở hữu và muốn gỡ tin, đoạn trích hoặc ảnh, hoặc muốn trang ngừng lấy tin từ nguồn của bạn, vui lòng <a href={ISSUES} rel="noopener">gửi yêu cầu tại đây</a>, kèm link bài và tên nguồn. Yêu cầu hợp lệ sẽ được xử lý sớm nhất có thể.</p>
+    </section>
+    <section>
+      <h2>Quyền riêng tư</h2>
+      <p>Trang không có tài khoản, không thu thập thông tin cá nhân và không gắn công cụ theo dõi quảng cáo. Trình duyệt chỉ lưu lựa chọn giao diện sáng hay tối của bạn.</p>
+    </section>
+    <section>
+      <h2>Nguồn đang dùng</h2>
+      <ul class="columns-1 sm:columns-2">
+        {active.map((s) => <li>{s.name}</li>)}
+      </ul>
+    </section>
+  </article>
+</Base>
+<style>
+  .policy h2 { font-family: var(--font-serif); font-size: 1.45rem; font-weight: 700; margin-bottom: 0.6rem; color: inherit; }
+  .policy ul { list-style: disc; padding-left: 1.25rem; }
+  .policy li + li { margin-top: 0.35rem; }
+  .policy a { text-decoration: underline; }
+  .policy code { font-size: 0.88em; background: rgb(148 163 184 / 0.15); padding: 0.05em 0.35em; border-radius: 4px; }
+</style>

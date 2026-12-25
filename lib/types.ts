@@ -17,6 +17,7 @@ export interface NewsItem {
   companies: string[];
   topics: string[];
   clusterId: string; // các tin cùng sự kiện có chung clusterId
+  image?: string; // địa chỉ ảnh do nguồn công bố (gắn lúc build từ data/images.json), không lưu ảnh
 }
 
 export interface SourceStatus {

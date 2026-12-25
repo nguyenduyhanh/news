@@ -2,6 +2,7 @@
 import Base from "../../../layouts/Base.astro";
 import Timeline from "../../../components/Timeline.astro";
 import Sidebar from "../../../components/Sidebar.astro";
+import TopicChips from "../../../components/TopicChips.astro";
 import PageHeader from "../../../components/PageHeader.astro";
 import { sections } from "../../../../config/taxonomy.ts";
 import { itemsInCategory, toStories } from "../../../lib/data.ts";
@@ -17,6 +18,7 @@ const def = sec.categories[category!];
 const stories = toStories(itemsInCategory(section!, category!));
 ---
 <Base title={def.name} description={def.description} rss={`/${section}/${category}/rss.xml`}>
+  <TopicChips class="mb-6" />
   <PageHeader
     title={def.name}
     description={def.description}
@@ -24,8 +26,8 @@ const stories = toStories(itemsInCategory(section!, category!));
     notice={sec.notice}
     count={stories.length}
   />
-  <div class="mt-8 grid gap-12 lg:grid-cols-12">
+  <div class="mt-8 grid grid-cols-1 gap-12 lg:grid-cols-12">
     <section class="lg:col-span-8"><Timeline stories={stories} showCategory={false} filter /></section>
-    <aside class="lg:col-span-4"><div class="lg:sticky lg:top-16"><Sidebar hideCategory={category} /></div></aside>
+    <aside class="lg:col-span-4"><div class="lg:sticky lg:top-20"><Sidebar hideCategory={category} /></div></aside>
   </div>
 </Base>
