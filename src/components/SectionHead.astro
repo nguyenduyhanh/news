@@ -1,0 +1,18 @@
+---
+// Đầu mục: vạch đen đậm phía trên, tên mục chữ có chân (kiểu NYT, The Atlantic).
+interface Props {
+  title: string;
+  href?: string;
+  description?: string;
+}
+const { title, href, description } = Astro.props;
+---
+<div class="mb-5 border-t-[3px] border-rule-strong pt-2">
+  <div class="flex items-baseline justify-between gap-4">
+    <h2 class="font-serif text-2xl font-bold tracking-tight">
+      {href ? <a href={href} class="hl">{title}</a> : title}
+    </h2>
+    {href && <a href={href} class="shrink-0 font-sans text-xs font-bold uppercase tracking-[0.1em] text-muted hover:text-link">Xem tất cả →</a>}
+  </div>
+  {description && <p class="mt-0.5 font-sans text-sm text-muted">{description}</p>}
+</div>

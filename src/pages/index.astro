@@ -5,6 +5,7 @@ import TopHeadlines from "../components/TopHeadlines.astro";
 import TopicChips from "../components/TopicChips.astro";
 import Timeline from "../components/Timeline.astro";
 import SectionBlock from "../components/SectionBlock.astro";
+import SectionHead from "../components/SectionHead.astro";
 import CompanyGrid from "../components/CompanyGrid.astro";
 import RankedList from "../components/RankedList.astro";
 import SourceList from "../components/SourceList.astro";
@@ -35,13 +36,11 @@ const popular = stories
   .sort((a, b) => b.others.length - a.others.length)
   .slice(0, 5);
 
-const accents: Record<string, string> = { ai: "bg-violet-500", "lap-trinh": "bg-emerald-500" };
 const blocks = Object.entries(sections).flatMap(([sid, s]) =>
   Object.entries(s.categories).map(([cid, c]) => ({
     title: c.name,
     description: c.description,
     href: `/${sid}/${cid}`,
-    accent: accents[cid] ?? "bg-sky-500",
     stories: mark(fresh(toStories(itemsInCategory(sid, cid))).slice(0, 5)),
   })),
 );
@@ -49,39 +48,34 @@ const feed = fresh(stories).slice(0, 25);
 ---
 <Base title="News" rss="/rss.xml">
   {!lead && (
-    <p class="rounded-2xl border border-dashed border-slate-300 py-16 text-center text-slate-500 dark:border-slate-700">
-      Chưa có tin. Chạy <code>npm run fetch</code> để lấy tin.
-    </p>
+    <p class="border-y border-rule py-16 text-center font-sans text-muted">Chưa có tin. Chạy <code>npm run fetch</code> để lấy tin.</p>
   )}
   {lead && (
     <>
       <TopicChips />
-      <section class="mt-6 grid gap-10 border-b border-slate-200 pb-10 lg:grid-cols-12 dark:border-slate-800">
-        <div class="lg:col-span-8"><LeadStory story={lead} /></div>
+      <section class="mt-6 grid gap-10 lg:grid-cols-12">
+        <div class="lg:col-span-8 lg:border-r lg:border-rule lg:pr-10"><LeadStory story={lead} /></div>
         <aside class="lg:col-span-4"><TopHeadlines latest={topLatest} popular={popular} /></aside>
       </section>
 
-      <div class="mt-12 space-y-14">
+      <div class="mt-14 space-y-14">
         {blocks.map((b) => <SectionBlock {...b} />)}
       </div>
 
-      <div class="mt-14 grid gap-12 border-t border-slate-200 pt-10 lg:grid-cols-12 dark:border-slate-800">
+      <div class="mt-14 grid gap-12 lg:grid-cols-12">
         <section class="lg:col-span-8">
-          <h2 class="mb-4 text-2xl font-extrabold tracking-tight">Dòng tin mới</h2>
+          <SectionHead title="Dòng tin mới" href="/cong-nghe" />
           <Timeline stories={feed} />
-          <p class="mt-2 text-center"><a href="/cong-nghe" class="inline-block rounded-full bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white hover:bg-slate-700 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200">Xem tất cả tin Công nghệ</a></p>
         </section>
         <aside class="lg:col-span-4">
-          <div class="space-y-10 lg:sticky lg:top-20">
+          <div class="space-y-10 lg:sticky lg:top-16">
             <RankedList title="Nhiều nguồn đưa tin" stories={popular} note={(s) => `${s.others.length + 1} nguồn · ${s.main.sourceName}`} />
             <SourceList />
           </div>
         </aside>
       </div>
 
-      <div class="mt-14 border-t border-slate-200 pt-10 dark:border-slate-800">
-        <CompanyGrid />
-      </div>
+      <div class="mt-14"><CompanyGrid /></div>
     </>
   )}
 </Base>

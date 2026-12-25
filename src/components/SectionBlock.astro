@@ -1,50 +1,38 @@
 ---
-// Khối mục con: một tin lớn + danh sách đánh số (kiểu TNW, VentureBeat, Genk).
+// Khối mục con: một tin lớn + danh sách đánh số, ngăn bằng đường kẻ mảnh.
 import type { Story } from "../lib/data.ts";
 import { formatDateTime } from "../lib/data.ts";
 import SourceLabel from "./SourceLabel.astro";
 import AlsoReported from "./AlsoReported.astro";
+import SectionHead from "./SectionHead.astro";
 
 interface Props {
   title: string;
   description: string;
   href: string;
   stories: Story[];
-  accent: string; // lớp màu cho vạch tiêu đề
 }
-const { title, description, href, stories, accent } = Astro.props;
+const { title, description, href, stories } = Astro.props;
 const [first, ...rest] = stories;
 ---
 {first && (
   <section>
-    <div class="mb-5 flex items-end justify-between gap-4">
-      <div class="flex items-center gap-3">
-        <span class:list={["h-8 w-1.5 rounded-full", accent]}></span>
-        <div>
-          <h2 class="text-2xl font-extrabold tracking-tight">{title}</h2>
-          <p class="text-sm text-slate-500 dark:text-slate-400">{description}</p>
-        </div>
-      </div>
-      <a href={href} class="shrink-0 text-sm font-semibold text-sky-700 hover:underline dark:text-sky-400">Xem tất cả →</a>
-    </div>
-    <div class="grid gap-8 md:grid-cols-2">
-      <article class="rounded-2xl bg-slate-50 p-6 dark:bg-slate-900">
+    <SectionHead title={title} href={href} description={description} />
+    <div class="grid gap-8 md:grid-cols-12">
+      <article class="md:col-span-7 md:border-r md:border-rule md:pr-8">
         <SourceLabel item={first.main} />
-        <h3 class="mt-3 text-xl font-bold leading-snug tracking-tight md:text-2xl">
-          <a href={first.main.url} target="_blank" rel="noopener noreferrer" class="transition-colors hover:text-sky-700 dark:hover:text-sky-400">{first.main.title}</a>
+        <h3 class="mt-2 font-serif text-[1.65rem] font-semibold leading-tight tracking-[-0.005em]">
+          <a href={first.main.url} target="_blank" rel="noopener noreferrer" class="hl">{first.main.title}</a>
         </h3>
-        {first.main.excerpt && <p class="mt-3 line-clamp-4 leading-relaxed text-slate-600 dark:text-slate-300">{first.main.excerpt}</p>}
-        <p class="mt-3 text-xs text-slate-500"><time datetime={first.main.publishedAt} data-rel>{formatDateTime(first.main.publishedAt)}</time></p>
+        {first.main.excerpt && <p class="mt-3 line-clamp-4 font-sans text-[15px] leading-relaxed text-ink-2">{first.main.excerpt}</p>}
+        <p class="mt-3 font-sans text-xs text-muted"><time datetime={first.main.publishedAt} data-rel>{formatDateTime(first.main.publishedAt)}</time></p>
         <AlsoReported others={first.others} />
       </article>
-      <ol class="divide-y divide-slate-200 dark:divide-slate-800">
-        {rest.map((s, n) => (
-          <li class="flex gap-4 py-3.5 first:pt-0">
-            <span class="w-5 shrink-0 text-lg font-extrabold leading-none text-slate-300 dark:text-slate-700">{n + 1}</span>
-            <div class="min-w-0">
-              <a href={s.main.url} target="_blank" rel="noopener noreferrer" class="font-semibold leading-snug transition-colors hover:text-sky-700 dark:hover:text-sky-400">{s.main.title}</a>
-              <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">{s.main.sourceName} · <time datetime={s.main.publishedAt} data-rel>{formatDateTime(s.main.publishedAt)}</time></p>
-            </div>
+      <ol class="divide-y divide-rule md:col-span-5">
+        {rest.map((s) => (
+          <li class="py-3.5 first:pt-0">
+            <a href={s.main.url} target="_blank" rel="noopener noreferrer" class="hl font-serif text-[1.1rem] font-semibold leading-snug">{s.main.title}</a>
+            <p class="mt-1 font-sans text-xs text-muted">{s.main.sourceName} · <time datetime={s.main.publishedAt} data-rel>{formatDateTime(s.main.publishedAt)}</time></p>
           </li>
         ))}
       </ol>
