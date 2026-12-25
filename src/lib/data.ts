@@ -4,6 +4,9 @@ import { sections } from "../../config/taxonomy.ts";
 import { companies, topics } from "../../config/tags.ts";
 
 const files = import.meta.glob<{ default: NewsItem[] }>("../../data/items/*.json", { eager: true });
+// Ảnh do nguồn công bố, theo id tin ("" = không có hoặc nguồn không cho hiện).
+const imageFiles = import.meta.glob<{ default: Record<string, string> }>("../../data/images.json", { eager: true });
+const images: Record<string, string> = Object.values(imageFiles)[0]?.default ?? {};
 
 // Chỉ dùng vài tháng gần nhất để trang nhẹ.
 const MONTHS_TO_SHOW = 3;
@@ -12,6 +15,7 @@ export function allItems(): NewsItem[] {
   const keys = Object.keys(files).sort().slice(-MONTHS_TO_SHOW);
   return keys
     .flatMap((k) => files[k].default)
+    .map((i) => (images[i.id] ? { ...i, image: images[i.id] } : i))
     .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 }
 

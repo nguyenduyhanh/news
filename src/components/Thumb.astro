@@ -1,0 +1,33 @@
+---
+// Ảnh nhỏ cạnh tiêu đề (kiểu VnExpress). Chỉ hiện khi nguồn có công bố ảnh.
+import type { NewsItem } from "../../lib/types.ts";
+import { imageCredit } from "../lib/visual.ts";
+
+interface Props {
+  item: NewsItem;
+  class?: string;
+}
+const { item, class: className } = Astro.props;
+const credit = imageCredit(item);
+---
+{item.image && (
+  <a
+    href={item.url}
+    target="_blank"
+    rel="noopener noreferrer"
+    tabindex="-1"
+    aria-hidden="true"
+    title={`Ảnh: ${credit}`}
+    class:list={["thumb block shrink-0 overflow-hidden rounded-lg bg-slate-100 dark:bg-slate-800", className]}
+  >
+    <img
+      src={item.image}
+      alt=""
+      loading="lazy"
+      decoding="async"
+      referrerpolicy="no-referrer"
+      class="h-full w-full object-cover transition-transform duration-300 hover:scale-[1.03]"
+      onerror="this.closest('.thumb').remove()"
+    />
+  </a>
+)}

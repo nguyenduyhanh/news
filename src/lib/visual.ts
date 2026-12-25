@@ -1,4 +1,4 @@
-// Ảnh bìa tự tạo cho mỗi tin (không lấy ảnh của bài gốc để tránh vấn đề bản quyền).
+// Ảnh bìa tự tạo cho mỗi tin, dùng khi nguồn không công bố ảnh hoặc không cho hiện ảnh.
 // Màu theo công ty, nếu không có thì theo mục con.
 import type { NewsItem } from "../../lib/types.ts";
 import { companies } from "../../config/tags.ts";
@@ -45,4 +45,13 @@ export function categoryAccent(category: string | null): string {
   if (category === "ai") return "text-violet-700 dark:text-violet-300";
   if (category === "lap-trinh") return "text-emerald-700 dark:text-emerald-300";
   return "text-sky-700 dark:text-sky-300";
+}
+
+// Ghi nguồn ảnh: tên miền của bài gốc (ảnh thuộc về trang đó, kể cả tin dẫn qua Hacker News).
+export function imageCredit(item: NewsItem): string {
+  try {
+    return new URL(item.url).hostname.replace(/^www\./, "");
+  } catch {
+    return item.sourceName;
+  }
 }

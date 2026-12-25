@@ -36,6 +36,8 @@ export interface SourceDef {
   selector?: HtmlSelector;
   // Chỉ cho hn-api: điểm tối thiểu.
   minScore?: number;
+  // false: không hiện ảnh của nguồn này (dùng ảnh tự tạo), ví dụ khi điều khoản của nguồn không cho dùng lại ảnh.
+  images?: boolean;
   note?: string;
 }
 

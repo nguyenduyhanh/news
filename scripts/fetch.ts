@@ -7,6 +7,7 @@ import { fetchSource, type RawItem } from "./sources-fetch.ts";
 import { cleanUrl, urlKey, makeExcerpt, toIsoDate, itemId } from "./normalize.ts";
 import { classify } from "./tag.ts";
 import { assignCluster, titleKey } from "./dedupe.ts";
+import { loadImages, saveImages, enrichImages } from "./images.ts";
 import {
   loadSeen, saveSeen, loadStatus, saveStatus, loadMonth, saveMonth, listMonths, monthOf,
 } from "./store.ts";
@@ -60,6 +61,7 @@ async function main() {
 
   const enabled = sources.filter((s) => s.enabled);
   const fresh: NewsItem[] = [];
+  const images = await loadImages();
   const warnings: string[] = [];
 
   for (const source of enabled) {
@@ -85,6 +87,7 @@ async function main() {
         seen.urls.push(uKey);
         seen.titles.push(tKey);
         fresh.push(item);
+        if (raw.image && source.images !== false) images[item.id] = raw.image;
         added++;
       }
       st.lastOk = now.toISOString();
@@ -126,6 +129,15 @@ async function main() {
 
   await saveSeen(seen);
   await saveStatus(status);
+
+  // Ảnh: tin chưa có ảnh từ RSS thì đọc thẻ ảnh chia sẻ của bài gốc (tối đa 80 tin mỗi lần).
+  const allRecent = [...recent, ...fresh];
+  try {
+    await enrichImages(allRecent, images, 80, new Set(sources.filter((s) => s.images === false).map((s) => s.id)));
+  } catch (err) {
+    console.error("Ảnh: lỗi khi tìm ảnh", err);
+  }
+  await saveImages(images, new Set(allRecent.map((i) => i.id)));
 
   console.log(`\nTổng cộng ${fresh.length} tin mới từ ${enabled.length} nguồn.`);
   if (warnings.length) {

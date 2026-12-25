@@ -123,8 +123,15 @@ File `.node-version` báo cho Cloudflare dùng Node 22. Mỗi lần GitHub Actio
 
 ## Lưu ý bản quyền
 
-- Chỉ hiện tiêu đề, trích đoạn khoảng 200 ký tự và link bài gốc. Không chép hay dịch toàn bộ bài, không lấy ảnh bài gốc.
+- Chỉ hiện tiêu đề, trích đoạn khoảng 200 ký tự và link bài gốc. Không chép hay dịch toàn bộ bài.
 - Ghi rõ nguồn trên mỗi tin.
+- Ảnh: làm theo cách các trang gom tin lớn (Google News, Flipboard) đang làm:
+  - Chỉ dùng ảnh xem trước mà chính trang gốc công bố để chia sẻ: ảnh trong RSS của nguồn, hoặc thẻ `og:image` / `twitter:image` của bài.
+  - Không tải về, không lưu, không sửa ảnh: trang hiện ảnh trực tiếp từ máy chủ của nguồn, ảnh nhỏ, ghi "Ảnh: tên miền" và dẫn link về bài gốc.
+  - Tôn trọng lựa chọn của trang gốc: bài có thẻ robots `max-image-preview:none` hoặc `noimageindex` (hoặc header `X-Robots-Tag` tương tự) thì không hiện ảnh.
+  - Muốn tắt hẳn ảnh của một nguồn: thêm `images: false` vào nguồn đó trong `config/sources.ts`.
+  - Không có ảnh hoặc ảnh lỗi thì hiện hình minh họa tự tạo. Chân trang có link để chủ trang báo gỡ ảnh.
+  - Danh sách ảnh nằm ở `data/images.json` (id tin → địa chỉ ảnh, rỗng là không có).
 - Nếu sau này có quảng cáo hay affiliate: tắt nguồn VnExpress hoặc xin phép, và thêm trang chính sách riêng tư.
 
 ## Việc tiếp theo (theo kế hoạch)
