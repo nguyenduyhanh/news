@@ -65,7 +65,7 @@ const feed = fresh(stories).slice(0, 25);
         {blocks.map((b) => <SectionBlock {...b} />)}
       </div>
 
-      <div class="mt-14 grid gap-12 border-t border-slate-200 pt-10 lg:grid-cols-12 dark:border-slate-800">
+      <div class="mt-14 grid grid-cols-1 gap-12 border-t border-slate-200 pt-10 lg:grid-cols-12 dark:border-slate-800">
         <section class="lg:col-span-8">
           <h2 class="mb-4 font-serif text-[1.75rem] font-bold tracking-tight">Dòng tin mới</h2>
           <Timeline stories={feed} />
