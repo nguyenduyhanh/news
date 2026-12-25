@@ -1,5 +1,45 @@
 [
   {
+    "id": "576d73184ea2",
+    "title": "The Grug Brained Developer (2022)",
+    "url": "https://grugbrain.dev/",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-25T13:35:44.000Z",
+    "fetchedAt": "2026-12-25T22:57:33.139Z",
+    "excerpt": "542 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "lap-trinh",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [
+      "cong-cu-dev"
+    ],
+    "clusterId": "576d73184ea2"
+  },
+  {
+    "id": "1b489e07c50c",
+    "title": "KFC Japan breach exposes up to 17.45M app accounts",
+    "url": "https://japan.kfc.co.jp/news_release/8208",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-25T11:12:12.000Z",
+    "fetchedAt": "2026-12-25T22:57:33.139Z",
+    "excerpt": "232 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": null,
+    "extraCategories": [],
+    "companies": [],
+    "topics": [
+      "san-pham"
+    ],
+    "clusterId": "1b489e07c50c"
+  },
+  {
     "id": "b7e836727a7d",
     "title": "Noel dưới con mắt của ChatGPT",
     "url": "https://genk.vn/noel-duoi-con-mat-cua-chatgpt-165261225120210548.chn",
