@@ -23,7 +23,7 @@ const credit = imageCredit(item);
 >
   <span aria-hidden="true" class:list={["relative z-10 font-extrabold leading-none tracking-tight drop-shadow-sm", labelSize]}>{c.label}</span>
   {item.image && (
-    <figure class="cover-photo absolute inset-0 z-20 m-0">
+    <figure class="cover-photo absolute inset-0 z-20 m-0 opacity-0 transition-opacity duration-300">
       <img
         src={item.image}
         alt=""
@@ -31,6 +31,7 @@ const credit = imageCredit(item);
         decoding="async"
         referrerpolicy="no-referrer"
         class="h-full w-full object-cover object-[center_30%]"
+        onload="this.closest('.cover-photo').classList.remove('opacity-0')"
         onerror="this.closest('.cover-photo').remove()"
       />
       {size !== "sm" && (
