@@ -86,6 +86,13 @@ const updated = lastUpdated();
       </div>
     </footer>
     <script>
+      // Điện thoại: cuộn menu để mục đang xem không bị che ở mép phải.
+      const navEl = document.querySelector('nav[aria-label="Danh mục"]');
+      const cur = navEl?.querySelector("[aria-current]");
+      if (navEl && cur) {
+        const d = cur.getBoundingClientRect().right - navEl.getBoundingClientRect().right;
+        if (d > -32) navEl.scrollLeft += d + 48;
+      }
       document.getElementById("theme-toggle")?.addEventListener("click", () => {
         const dark = document.documentElement.classList.toggle("dark");
         localStorage.setItem("theme", dark ? "dark" : "light");
