@@ -22,6 +22,33 @@ export async function loadImages(): Promise<ImageMap> {
   }
 }
 
+// id tin -> số ký tự trích tối đa trang gốc cho phép: -1 không giới hạn, 0 không cho trích (nosnippet).
+export type SnippetMap = Record<string, number>;
+const SNIPPETS_FILE = join(DATA_DIR, "snippets.json");
+
+export async function loadSnippets(): Promise<SnippetMap> {
+  try {
+    return JSON.parse(await readFile(SNIPPETS_FILE, "utf8"));
+  } catch (err: any) {
+    if (err?.code === "ENOENT") return {};
+    throw err;
+  }
+}
+
+export async function saveSnippets(map: SnippetMap, keepIds: Set<string>): Promise<void> {
+  const out: SnippetMap = {};
+  for (const id of Object.keys(map).sort()) if (keepIds.has(id)) out[id] = map[id];
+  await writeFile(SNIPPETS_FILE, JSON.stringify(out, null, 2) + "\n", "utf8");
+}
+
+// Đọc giới hạn trích đoạn trong thẻ robots, như Google tôn trọng: nosnippet, max-snippet:N.
+export function snippetLimit(robots: string | null | undefined): number {
+  if (!robots) return -1;
+  if (/(^|[\s,])nosnippet/i.test(robots)) return 0;
+  const m = robots.match(/max-snippet\s*:\s*(-?\d+)/i);
+  return m ? Math.max(-1, Number(m[1])) : -1;
+}
+
 export async function saveImages(map: ImageMap, keepIds: Set<string>): Promise<void> {
   // Bỏ mục của tin đã không còn trong dữ liệu để file không phình.
   const out: ImageMap = {};
@@ -79,10 +106,19 @@ export function imagesForbidden(robots: string | null | undefined): boolean {
   return !!robots && NO_IMAGE.test(robots);
 }
 
+function robotsOf($: cheerio.CheerioAPI): string {
+  return $('meta[name="robots"], meta[name="googlebot"]').map((_, el) => $(el).attr("content") ?? "").get().join(",");
+}
+
+// Giới hạn trích đoạn đọc từ <head> của trang.
+export function metaSnippetLimit(html: string): number {
+  return snippetLimit(robotsOf(cheerio.load(html)));
+}
+
 // Đọc thẻ ảnh chia sẻ trong phần <head> của trang. Trả về null nếu trang cấm hiện ảnh.
 export function metaImage(html: string, base: string): string | null {
   const $ = cheerio.load(html);
-  const robots = $('meta[name="robots"], meta[name="googlebot"]').map((_, el) => $(el).attr("content") ?? "").get().join(",");
+  const robots = robotsOf($);
   if (imagesForbidden(robots)) return null;
   const pick = (sel: string) => $(sel).first().attr("content");
   return (
@@ -94,7 +130,7 @@ export function metaImage(html: string, base: string): string | null {
   );
 }
 
-async function fetchHead(url: string): Promise<string | null> {
+async function fetchHead(url: string): Promise<{ html: string; robotsHeader: string } | null> {
   try {
     const res = await fetch(url, {
       headers: { "user-agent": USER_AGENT, accept: "text/html" },
@@ -102,7 +138,7 @@ async function fetchHead(url: string): Promise<string | null> {
       redirect: "follow",
     });
     if (!res.ok || !(res.headers.get("content-type") ?? "").includes("html") || !res.body) return null;
-    if (imagesForbidden(res.headers.get("x-robots-tag"))) return null;
+    const robotsHeader = res.headers.get("x-robots-tag") ?? "";
     // Chỉ đọc đầu trang (thẻ meta nằm trong <head>), tối đa 300 KB.
     const reader = res.body.getReader();
     const chunks: Uint8Array[] = [];
@@ -115,33 +151,49 @@ async function fetchHead(url: string): Promise<string | null> {
       if (new TextDecoder().decode(value).includes("</head>")) break;
     }
     reader.cancel().catch(() => {});
-    return new TextDecoder().decode(Buffer.concat(chunks));
+    return { html: new TextDecoder().decode(Buffer.concat(chunks)), robotsHeader };
   } catch {
     return null;
   }
 }
 
-// Tìm ảnh cho các tin chưa có, mới nhất trước, tối đa `limit` tin mỗi lần chạy.
+// Mỗi tin mới: đọc phần đầu trang gốc một lần để biết trang cho trích bao nhiêu chữ và có
+// cho hiện ảnh xem trước không. Mới nhất trước, tối đa `limit` tin mỗi lần chạy.
 export async function enrichImages(
-  items: NewsItem[], map: ImageMap, limit: number, noImageSources: Set<string>, maxAgeDays = 14,
+  items: NewsItem[], map: ImageMap, snippets: SnippetMap, limit: number, noImageSources: Set<string>, maxAgeDays = 14,
 ): Promise<number> {
   const minDate = new Date(Date.now() - maxAgeDays * 86_400_000).toISOString();
-  for (const i of items) if (noImageSources.has(i.source)) map[i.id] = "";
   const todo = items
-    .filter((i) => !(i.id in map) && i.publishedAt >= minDate)
+    .filter((i) => !(i.id in snippets) && i.publishedAt >= minDate)
     .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
     .slice(0, limit);
   let found = 0;
   for (let i = 0; i < todo.length; i += 6) {
     await Promise.all(
       todo.slice(i, i + 6).map(async (item) => {
-        const html = await fetchHead(item.url);
-        const img = html ? metaImage(html, item.url) : null;
-        map[item.id] = img ?? "";
-        if (img) found++;
+        const page = await fetchHead(item.url);
+        if (!page) {
+          snippets[item.id] = -1;
+          if (!(item.id in map)) map[item.id] = "";
+          return;
+        }
+        const headerLimit = snippetLimit(page.robotsHeader);
+        const metaLimit = metaSnippetLimit(page.html);
+        const limits = [headerLimit, metaLimit].filter((n) => n >= 0);
+        snippets[item.id] = limits.length ? Math.min(...limits) : -1;
+        if (imagesForbidden(page.robotsHeader) || /max-image-preview\s*:\s*none|noimageindex/i.test(page.html.match(/<meta[^>]+name=["'](?:robots|googlebot)["'][^>]*>/gi)?.join(" ") ?? "")) {
+          map[item.id] = ""; // trang không cho hiện ảnh: bỏ cả ảnh từ RSS
+          return;
+        }
+        if (!map[item.id]) {
+          const img = metaImage(page.html, item.url);
+          map[item.id] = img ?? "";
+          if (img) found++;
+        }
       }),
     );
   }
-  console.log(`Ảnh: thử ${todo.length} tin, tìm được ${found} ảnh.`);
+  for (const i of items) if (noImageSources.has(i.source)) map[i.id] = "";
+  console.log(`Trang gốc: đọc ${todo.length} tin, thêm ${found} ảnh.`);
   return found;
 }

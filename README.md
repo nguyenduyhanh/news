@@ -123,7 +123,9 @@ File `.node-version` báo cho Cloudflare dùng Node 22. Mỗi lần GitHub Actio
 
 ## Lưu ý bản quyền
 
-- Chỉ hiện tiêu đề, trích đoạn khoảng 200 ký tự và link bài gốc. Không chép hay dịch toàn bộ bài.
+- Chỉ hiện tiêu đề, trích đoạn tối đa 160 ký tự và link bài gốc. Không chép hay dịch toàn bộ bài.
+- Tôn trọng thẻ robots của bài gốc: `nosnippet` thì không trích, `max-snippet:N` thì trích không quá N ký tự (lưu ở `data/snippets.json`). Nguồn đặt `excerpt: false` trong `config/sources.ts` thì chỉ hiện tiêu đề và link.
+- Trang `/chinh-sach` nói rõ cách làm và cách yêu cầu gỡ nội dung.
 - Ghi rõ nguồn trên mỗi tin.
 - Ảnh: làm theo cách các trang gom tin lớn (Google News, Flipboard) đang làm:
   - Chỉ dùng ảnh xem trước mà chính trang gốc công bố để chia sẻ: ảnh trong RSS của nguồn, hoặc thẻ `og:image` / `twitter:image` của bài.
@@ -133,6 +135,7 @@ File `.node-version` báo cho Cloudflare dùng Node 22. Mỗi lần GitHub Actio
   - Không có ảnh hoặc ảnh lỗi thì hiện hình minh họa tự tạo. Chân trang có link để chủ trang báo gỡ ảnh.
   - Danh sách ảnh nằm ở `data/images.json` (id tin → địa chỉ ảnh, rỗng là không có).
 - Nếu sau này có quảng cáo hay affiliate: tắt nguồn VnExpress hoặc xin phép, và thêm trang chính sách riêng tư.
+- Pháp lý ở Việt Nam (không phải tư vấn pháp lý): Nghị định 147/2024/NĐ-CP (Điều 24, 25) yêu cầu trang cá nhân có cung cấp thông tin tổng hợp phải có Giấy phép thiết lập trang thông tin điện tử tổng hợp; giấy phép cấp cho tổ chức, doanh nghiệp, cần tên miền .vn, máy chủ tại Việt Nam và thỏa thuận bằng văn bản nếu dẫn lại tin của cơ quan báo chí. Nghị định 174/2026/NĐ-CP (hiệu lực 1/7/2026) phạt việc sao chép, đăng lại tác phẩm báo chí không được đồng ý; chia sẻ link đơn thuần không bị coi là vi phạm. Trước khi mở rộng hoặc kiếm tiền từ trang, nên hỏi luật sư.
 
 ## Việc tiếp theo (theo kế hoạch)
 

@@ -38,6 +38,8 @@ export interface SourceDef {
   minScore?: number;
   // false: không hiện ảnh của nguồn này (dùng ảnh tự tạo), ví dụ khi điều khoản của nguồn không cho dùng lại ảnh.
   images?: boolean;
+  // false: chỉ hiện tiêu đề và link, không hiện trích đoạn (dùng khi chưa có thỏa thuận với nguồn).
+  excerpt?: boolean;
   note?: string;
 }
 

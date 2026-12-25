@@ -2,6 +2,7 @@
 // Lưới theo công ty, mỗi ô 3 tin mới (kiểu khối khu vực của Rest of World).
 import { companies } from "../../config/tags.ts";
 import { allItems, toStories } from "../lib/data.ts";
+import Thumb from "./Thumb.astro";
 
 interface Props {
   exclude?: string[];
@@ -27,8 +28,11 @@ const cells = Object.entries(companies)
         <div class="border-t-2 border-slate-900 pt-3 dark:border-white">
           <a href={`/cong-ty/${c.id}`} class="flex items-center justify-between text-sm font-bold uppercase tracking-wider hover:text-sky-700 dark:hover:text-sky-400">{c.name}<span aria-hidden="true">→</span></a>
           <ul class="mt-2 space-y-2.5">
-            {c.stories.map((s) => (
-              <li><a href={s.main.url} target="_blank" rel="noopener noreferrer" class="font-serif text-[1.05rem] font-medium leading-snug text-slate-800 transition-colors hover:text-sky-700 dark:text-slate-300 dark:hover:text-sky-400">{s.main.title}</a></li>
+            {c.stories.map((s, n) => (
+              <li class:list={[n === 0 && "flex items-start gap-3"]}>
+                {n === 0 && <Thumb item={s.main} class="h-14 w-20" />}
+                <a href={s.main.url} target="_blank" rel="noopener noreferrer" class:list={["font-serif text-[1.05rem] leading-snug text-slate-800 transition-colors hover:text-sky-700 dark:text-slate-300 dark:hover:text-sky-400", n === 0 ? "font-semibold" : "font-medium"]}>{s.main.title}</a>
+              </li>
             ))}
           </ul>
         </div>

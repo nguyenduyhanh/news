@@ -7,7 +7,7 @@ import { classify } from "./tag.ts";
 import { jaccard } from "./dedupe.ts";
 import { hasKeyword } from "../lib/match.ts";
 import type { SourceDef } from "../config/sources.ts";
-import { safeImageUrl, metaImage } from "./images.ts";
+import { safeImageUrl, metaImage, snippetLimit } from "./images.ts";
 
 const generic: SourceDef = {
   id: "test", name: "Test", type: "rss", url: "https://example.com/feed", enabled: true,
@@ -79,5 +79,9 @@ assert.equal(metaImage(`<head><meta name="robots" content="index, max-image-prev
 assert.equal(safeImageUrl("https://x.com/silicon-valley.jpg"), "https://x.com/silicon-valley.jpg");
 assert.equal(safeImageUrl("https://x.com/logo.svg"), null);
 assert.equal(safeImageUrl("http://x.com/p.jpg"), "https://x.com/p.jpg");
+
+assert.equal(snippetLimit("index, nosnippet"), 0);
+assert.equal(snippetLimit("max-snippet:50, max-image-preview:large"), 50);
+assert.equal(snippetLimit("index, follow"), -1);
 
 console.log("Tất cả kiểm tra đều qua.");
