@@ -2,6 +2,7 @@
 import Base from "../../../layouts/Base.astro";
 import Timeline from "../../../components/Timeline.astro";
 import Sidebar from "../../../components/Sidebar.astro";
+import TopicChips from "../../../components/TopicChips.astro";
 import PageHeader from "../../../components/PageHeader.astro";
 import { sections } from "../../../../config/taxonomy.ts";
 import { itemsInCategory, toStories } from "../../../lib/data.ts";
@@ -17,6 +18,7 @@ const def = sec.categories[category!];
 const stories = toStories(itemsInCategory(section!, category!));
 ---
 <Base title={def.name} description={def.description} rss={`/${section}/${category}/rss.xml`}>
+  <TopicChips class="mb-6" />
   <PageHeader
     title={def.name}
     description={def.description}

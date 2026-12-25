@@ -1,23 +1,55 @@
 ---
-// Hàng "Chủ đề nổi bật" dưới menu (kiểu Tuổi Trẻ).
+// Hàng "Chủ đề nổi bật" dưới menu (kiểu Tuổi Trẻ). Hiện trên mọi trang để chuyển
+// thẳng giữa các công ty và chủ đề; mục đang xem được tô đậm.
 import { companies, topics } from "../../config/tags.ts";
 import { allItems } from "../lib/data.ts";
 
+interface Props {
+  current?: string; // đường dẫn của mục đang xem, ví dụ "/cong-ty/openai"
+  class?: string;
+}
+const { current, class: className } = Astro.props;
+
 const items = allItems();
 const count = (pred: (i: (typeof items)[number]) => boolean) => items.filter(pred).length;
-const chips = [
+const all = [
   ...Object.entries(companies).map(([id, c]) => ({ href: `/cong-ty/${id}`, label: c.name, n: count((i) => i.companies.includes(id)) })),
   ...Object.entries(topics).map(([id, t]) => ({ href: `/chu-de/${id}`, label: t.name, n: count((i) => i.topics.includes(id)) })),
 ]
   .filter((c) => c.n > 0)
-  .sort((a, b) => b.n - a.n)
-  .slice(0, 10);
+  .sort((a, b) => b.n - a.n);
+const chips = all.slice(0, 10);
+// Mục đang xem luôn có trong hàng, kể cả khi ít tin.
+const cur = all.find((c) => c.href === current);
+if (cur && !chips.includes(cur)) chips.push(cur);
 ---
 {chips.length > 0 && (
-  <div class="no-scrollbar -mx-4 flex items-center gap-2 overflow-x-auto px-4 pb-1">
+  <nav aria-label="Chủ đề nổi bật" data-topic-chips class:list={["no-scrollbar -mx-4 flex items-center gap-2 overflow-x-auto px-4 pb-1", className]}>
     <span class="shrink-0 text-xs font-bold uppercase tracking-wider text-slate-400">Chủ đề nổi bật</span>
-    {chips.map((c) => (
-      <a href={c.href} class="shrink-0 rounded-full border border-slate-200 px-3 py-1 text-sm font-medium text-slate-700 hover:border-slate-900 hover:text-slate-900 dark:border-slate-700 dark:text-slate-300 dark:hover:border-white dark:hover:text-white">{c.label}</a>
-    ))}
-  </div>
+    {chips.map((c) => {
+      const active = c.href === current;
+      return (
+        <a
+          href={c.href}
+          aria-current={active ? "page" : undefined}
+          class:list={[
+            "shrink-0 rounded-full border px-3 py-1 text-sm font-medium transition-colors",
+            active
+              ? "border-slate-900 bg-slate-900 text-white dark:border-white dark:bg-white dark:text-slate-900"
+              : "border-slate-200 text-slate-700 hover:border-slate-900 hover:text-slate-900 dark:border-slate-700 dark:text-slate-300 dark:hover:border-white dark:hover:text-white",
+          ]}
+        >{c.label}</a>
+      );
+    })}
+  </nav>
 )}
+<script>
+  // Cuộn hàng để mục đang xem luôn nằm trong tầm nhìn (nhất là trên điện thoại).
+  const row = document.querySelector<HTMLElement>("[data-topic-chips]");
+  const act = row?.querySelector<HTMLElement>("[aria-current]");
+  if (row && act) {
+    const r = row.getBoundingClientRect();
+    const a = act.getBoundingClientRect();
+    if (a.right > r.right - 24 || a.left < r.left) row.scrollLeft += a.left - r.left - r.width / 2 + a.width / 2;
+  }
+</script>

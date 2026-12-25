@@ -2,6 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import Timeline from "../../components/Timeline.astro";
 import Sidebar from "../../components/Sidebar.astro";
+import TopicChips from "../../components/TopicChips.astro";
 import PageHeader from "../../components/PageHeader.astro";
 import { companies } from "../../../config/tags.ts";
 import { allItems, toStories } from "../../lib/data.ts";
@@ -14,6 +15,7 @@ const def = companies[slug!];
 const stories = toStories(allItems().filter((i) => i.companies.includes(slug!)));
 ---
 <Base title={`Tin ${def.name}`} description={`Tin mới về ${def.name}.`}>
+  <TopicChips current={`/cong-ty/${slug}`} class="mb-6" />
   <PageHeader title={def.name} description={`Tin mới về ${def.name} từ trang chính thức và báo công nghệ.`} count={stories.length} />
   <div class="mt-8 grid grid-cols-1 gap-12 lg:grid-cols-12">
     <section class="lg:col-span-8"><Timeline stories={stories} /></section>
