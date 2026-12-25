@@ -19,9 +19,9 @@ const labelSize = { lg: "text-4xl", md: "text-2xl", sm: "text-sm" }[size];
   ]}
   aria-hidden="true"
 >
-  <span class:list={["font-extrabold leading-none tracking-tight drop-shadow-sm", labelSize]}>{c.label}</span>
+  <span class:list={["relative z-10 font-extrabold leading-none tracking-tight drop-shadow-sm", labelSize]}>{c.label}</span>
   {size !== "sm" && (
-    <span class="absolute right-3 top-3 rounded-full bg-black/25 px-2.5 py-1 text-[11px] font-medium text-white backdrop-blur-sm">
+    <span class="absolute right-3 top-3 z-10 rounded-full bg-black/25 px-2.5 py-1 text-[11px] font-medium text-white backdrop-blur-sm">
       {item.sourceName}
     </span>
   )}

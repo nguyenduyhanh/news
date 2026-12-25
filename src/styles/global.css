@@ -19,7 +19,11 @@ html {
 }
 
 /* Hoa văn nhẹ trên ảnh bìa tự tạo */
-.cover-pattern {
+.cover-pattern::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
   background-image:
     radial-gradient(circle at 85% 15%, rgb(255 255 255 / 0.28), transparent 45%),
     radial-gradient(circle at 10% 110%, rgb(0 0 0 / 0.25), transparent 50%),
