@@ -164,7 +164,7 @@ export async function enrichImages(
 ): Promise<number> {
   const minDate = new Date(Date.now() - maxAgeDays * 86_400_000).toISOString();
   const todo = items
-    .filter((i) => !(i.id in snippets) && i.publishedAt >= minDate)
+    .filter((i) => !(i.id in snippets) && !noImageSources.has(i.source) && i.publishedAt >= minDate)
     .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
     .slice(0, limit);
   let found = 0;

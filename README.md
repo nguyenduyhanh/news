@@ -124,7 +124,7 @@ File `.node-version` báo cho Cloudflare dùng Node 22. Mỗi lần GitHub Actio
 ## Lưu ý bản quyền
 
 - Chỉ hiện tiêu đề, trích đoạn tối đa 160 ký tự và link bài gốc. Không chép hay dịch toàn bộ bài.
-- Tôn trọng thẻ robots của bài gốc: `nosnippet` thì không trích, `max-snippet:N` thì trích không quá N ký tự (lưu ở `data/snippets.json`). Nguồn đặt `excerpt: false` trong `config/sources.ts` thì chỉ hiện tiêu đề và link.
+- Tôn trọng thẻ robots của bài gốc: `nosnippet` thì không trích, `max-snippet:N` thì trích không quá N ký tự (lưu ở `data/snippets.json`). Báo Việt Nam (`lang: "vi"`, `tier: "press"`) mặc định chỉ hiện tiêu đề và link, không trích đoạn, không ảnh; chỉ đặt `excerpt: true` / `images: true` khi đã có thỏa thuận với tòa soạn. Nguồn khác đặt `excerpt: false` hoặc `images: false` để tắt.
 - Trang `/chinh-sach` nói rõ cách làm và cách yêu cầu gỡ nội dung.
 - Ghi rõ nguồn trên mỗi tin.
 - Ảnh: làm theo cách các trang gom tin lớn (Google News, Flipboard) đang làm:

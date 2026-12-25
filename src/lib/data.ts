@@ -2,7 +2,7 @@
 import type { NewsItem } from "../../lib/types.ts";
 import { sections } from "../../config/taxonomy.ts";
 import { companies, topics } from "../../config/tags.ts";
-import { sources } from "../../config/sources.ts";
+import { sources, showsExcerpt, showsImages } from "../../config/sources.ts";
 
 const files = import.meta.glob<{ default: NewsItem[] }>("../../data/items/*.json", { eager: true });
 // Ảnh do nguồn công bố, theo id tin ("" = không có hoặc nguồn không cho hiện).
@@ -11,8 +11,8 @@ const images: Record<string, string> = Object.values(imageFiles)[0]?.default ?? 
 // Giới hạn trích đoạn trang gốc cho phép (thẻ robots nosnippet / max-snippet), theo id tin.
 const snippetFiles = import.meta.glob<{ default: Record<string, number> }>("../../data/snippets.json", { eager: true });
 const snippets: Record<string, number> = Object.values(snippetFiles)[0]?.default ?? {};
-const noExcerptSources = new Set(sources.filter((s) => s.excerpt === false).map((s) => s.id));
-const noImageSources = new Set(sources.filter((s) => s.images === false).map((s) => s.id));
+const noExcerptSources = new Set(sources.filter((s) => !showsExcerpt(s)).map((s) => s.id));
+const noImageSources = new Set(sources.filter((s) => !showsImages(s)).map((s) => s.id));
 
 // Trích đoạn ngắn: tối đa 160 ký tự (như đoạn mô tả của Google News), và không dài hơn mức trang gốc cho phép.
 export const EXCERPT_MAX = 160;

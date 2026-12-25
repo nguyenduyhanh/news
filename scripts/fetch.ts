@@ -1,6 +1,6 @@
 // Lấy tin từ mọi nguồn đang bật, chuẩn hóa, bỏ trùng, gắn nhãn rồi lưu JSON.
 // Chạy: npm run fetch
-import { sources, type SourceDef } from "../config/sources.ts";
+import { sources, showsImages, type SourceDef } from "../config/sources.ts";
 import { sections } from "../config/taxonomy.ts";
 import type { NewsItem } from "../lib/types.ts";
 import { fetchSource, type RawItem } from "./sources-fetch.ts";
@@ -88,7 +88,7 @@ async function main() {
         seen.urls.push(uKey);
         seen.titles.push(tKey);
         fresh.push(item);
-        if (raw.image && source.images !== false) images[item.id] = raw.image;
+        if (raw.image && showsImages(source)) images[item.id] = raw.image;
         added++;
       }
       st.lastOk = now.toISOString();
@@ -134,7 +134,7 @@ async function main() {
   // Đọc phần đầu bài gốc: giới hạn trích đoạn, có cho hiện ảnh không, thẻ ảnh chia sẻ (tối đa 80 tin mỗi lần).
   const allRecent = [...recent, ...fresh];
   try {
-    await enrichImages(allRecent, images, snippets, 80, new Set(sources.filter((s) => s.images === false).map((s) => s.id)));
+    await enrichImages(allRecent, images, snippets, 80, new Set(sources.filter((s) => !showsImages(s)).map((s) => s.id)));
   } catch (err) {
     console.error("Ảnh: lỗi khi tìm ảnh", err);
   }

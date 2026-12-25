@@ -12,7 +12,7 @@ const ISSUES = "https://github.com/nguyenduyhanh/news/issues";
     <section>
       <h2>Trang này hiển thị gì</h2>
       <ul>
-        <li>Chỉ tiêu đề, một đoạn trích ngắn (tối đa 160 ký tự) và link về bài gốc. Không chép, không dịch, không viết lại toàn bộ bài.</li>
+        <li>Chỉ tiêu đề, một đoạn trích ngắn (tối đa 160 ký tự, riêng báo Việt Nam thì không trích) và link về bài gốc. Không chép, không dịch, không viết lại toàn bộ bài.</li>
         <li>Mỗi tin ghi rõ tên nguồn. Bấm vào tin là mở bài ở trang gốc, nên lượt đọc thuộc về trang gốc.</li>
         <li>Tin được lấy và gắn nhãn tự động bằng máy, có thể sai. Trang không biên tập lại nội dung của nguồn.</li>
       </ul>
@@ -22,6 +22,7 @@ const ISSUES = "https://github.com/nguyenduyhanh/news/issues";
       <ul>
         <li>Chỉ lấy tin từ nguồn công khai: RSS do chính nguồn phát hành, trang tin công khai và API công khai của Hacker News.</li>
         <li>Làm theo thẻ robots mà Google cũng làm theo: bài có <code>nosnippet</code> thì không hiện đoạn trích, có <code>max-snippet</code> thì trích không dài hơn mức đó, có <code>max-image-preview:none</code> hoặc <code>noimageindex</code> thì không hiện ảnh.</li>
+        <li>Với báo Việt Nam, trang chỉ hiện tiêu đề và link về bài gốc, không trích đoạn và không dùng ảnh, trừ khi đã có thỏa thuận với tòa soạn.</li>
         <li>Nguồn nào yêu cầu, trang có thể chỉ hiện tiêu đề và link, hoặc ngừng lấy tin hẳn.</li>
       </ul>
     </section>
