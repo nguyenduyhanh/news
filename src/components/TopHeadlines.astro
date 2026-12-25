@@ -23,9 +23,9 @@ const tabs = [
     <ol data-panel={t.id} hidden={i !== 0} class="divide-y divide-slate-100 dark:divide-slate-800/70">
       {t.stories.map((s, n) => (
         <li class="flex gap-4 py-3.5">
-          <span class="w-5 shrink-0 font-serif text-2xl font-semibold leading-none text-sky-600/40 dark:text-sky-400/40">{n + 1}</span>
+          <span class="w-5 shrink-0 font-serif text-2xl font-bold leading-none text-sky-600/40 dark:text-sky-400/40">{n + 1}</span>
           <div class="min-w-0">
-            <a href={s.main.url} target="_blank" rel="noopener noreferrer" class="font-serif text-[1.08rem] font-semibold leading-snug transition-colors hover:text-sky-700 dark:hover:text-sky-400">{s.main.title}</a>
+            <a href={s.main.url} target="_blank" rel="noopener noreferrer" class="font-serif text-[1.08rem] font-bold leading-snug transition-colors hover:text-sky-700 dark:hover:text-sky-400">{s.main.title}</a>
             <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">
               {s.main.sourceName} · <time datetime={s.main.publishedAt} data-rel>{formatDateTime(s.main.publishedAt)}</time>
               {s.others.length > 0 && <span class="text-amber-700 dark:text-amber-400"> · {s.others.length + 1} nguồn</span>}

@@ -37,7 +37,7 @@ const [first, ...rest] = stories;
           </a>
         )}
         <SourceLabel item={first.main} />
-        <h3 class="mt-3 font-serif text-[1.45rem] font-semibold leading-tight md:text-[1.7rem]">
+        <h3 class="mt-3 font-serif text-[1.45rem] font-bold leading-tight md:text-[1.7rem]">
           <a href={first.main.url} target="_blank" rel="noopener noreferrer" class="transition-colors hover:text-sky-700 dark:hover:text-sky-400">{first.main.title}</a>
         </h3>
         {first.main.excerpt && <p class="mt-3 line-clamp-4 leading-relaxed text-slate-600 dark:text-slate-300">{first.main.excerpt}</p>}
@@ -47,9 +47,9 @@ const [first, ...rest] = stories;
       <ol class="divide-y divide-slate-200 dark:divide-slate-800">
         {rest.map((s, n) => (
           <li class="flex gap-4 py-3.5 first:pt-0">
-            <span class="w-5 shrink-0 font-serif text-2xl font-semibold leading-none text-slate-300 dark:text-slate-700">{n + 1}</span>
+            <span class="w-5 shrink-0 font-serif text-2xl font-bold leading-none text-slate-300 dark:text-slate-700">{n + 1}</span>
             <div class="min-w-0 flex-1">
-              <a href={s.main.url} target="_blank" rel="noopener noreferrer" class="font-serif text-[1.08rem] font-semibold leading-snug transition-colors hover:text-sky-700 dark:hover:text-sky-400">{s.main.title}</a>
+              <a href={s.main.url} target="_blank" rel="noopener noreferrer" class="font-serif text-[1.08rem] font-bold leading-snug transition-colors hover:text-sky-700 dark:hover:text-sky-400">{s.main.title}</a>
               <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">{s.main.sourceName} · <time datetime={s.main.publishedAt} data-rel>{formatDateTime(s.main.publishedAt)}</time></p>
             </div>
             <Thumb item={s.main} class="h-16 w-24" />
