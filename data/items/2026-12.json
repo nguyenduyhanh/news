@@ -1,5 +1,104 @@
 [
   {
+    "id": "9fa28a918b00",
+    "title": "Lập trình viên đưa AI vào máy tính Casio, nhưng chatbot chỉ biết chửi người dùng và từ chối giải toán",
+    "url": "https://genk.vn/lap-trinh-vien-dua-ai-vao-may-tinh-casio-nhung-chatbot-chi-biet-chui-nguoi-dung-va-tu-choi-giai-toan-165261225174745186.chn",
+    "source": "genk-ai",
+    "sourceName": "Genk AI",
+    "sourceTier": "press",
+    "attribution": "Theo Genk.vn",
+    "publishedAt": "2026-12-26T01:25:00.000Z",
+    "fetchedAt": "2026-12-26T05:55:46.676Z",
+    "excerpt": "Một lập trình viên đã đưa chatbot AI lên máy tính Casio đời cũ, nhưng thay vì giúp giải bài tập, nó lại có tính cách cộc cằn, thích xúc phạm người dùng và thường xuyên từ chối trả lời.",
+    "lang": "vi",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [
+      "lap-trinh"
+    ],
+    "companies": [],
+    "topics": [],
+    "clusterId": "9fa28a918b00"
+  },
+  {
+    "id": "c29ce0efef08",
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "source": "techcrunch-ai",
+    "sourceName": "TechCrunch AI",
+    "sourceTier": "press",
+    "publishedAt": "2026-12-25T23:25:29.000Z",
+    "fetchedAt": "2026-12-26T05:55:46.676Z",
+    "excerpt": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence…",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [
+      "chinh-sach"
+    ],
+    "clusterId": "c29ce0efef08"
+  },
+  {
+    "id": "c95cdd6caf15",
+    "title": "Evil Attractor States in LLMs",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-25T23:17:07.000Z",
+    "fetchedAt": "2026-12-26T05:55:46.676Z",
+    "excerpt": "155 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "c95cdd6caf15"
+  },
+  {
+    "id": "e06f5204c3ed",
+    "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+    "url": "https://github.com/daedlock/hyperbox",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-25T20:26:59.000Z",
+    "fetchedAt": "2026-12-26T05:55:46.676Z",
+    "excerpt": "151 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "lap-trinh",
+    "extraCategories": [],
+    "companies": [
+      "apple"
+    ],
+    "topics": [],
+    "clusterId": "e06f5204c3ed"
+  },
+  {
+    "id": "ed76c0b96ecd",
+    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-25T19:58:31.000Z",
+    "fetchedAt": "2026-12-26T05:55:46.676Z",
+    "excerpt": "297 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic"
+    ],
+    "topics": [],
+    "clusterId": "ed76c0b96ecd"
+  },
+  {
     "id": "576d73184ea2",
     "title": "The Grug Brained Developer (2022)",
     "url": "https://grugbrain.dev/",
