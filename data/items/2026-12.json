@@ -1,5 +1,47 @@
 [
   {
+    "id": "d28330fe8046",
+    "title": "Loạt thủ đoạn liều lĩnh để tuồn chip NVIDIA vào Trung Quốc: Từ đóng giả làm rác thải, đến định đốt cả trung tâm dữ liệu",
+    "url": "https://genk.vn/loat-thu-doan-lieu-linh-de-tuon-chip-nvidia-vao-trung-quoc-tu-dong-gia-lam-rac-thai-den-dinh-dot-ca-trung-tam-du-lieu-165261226154950455.chn",
+    "source": "genk-ai",
+    "sourceName": "Genk AI",
+    "sourceTier": "press",
+    "attribution": "Theo Genk.vn",
+    "publishedAt": "2026-12-26T08:49:00.000Z",
+    "fetchedAt": "2026-12-26T13:06:59.963Z",
+    "excerpt": "Khi Mỹ siết chặt hàng rào kiểm soát xuất khẩu chip AI, giới buôn lậu liên tục tung ra những chiêu thức ngày càng táo bạo để đưa máy chủ NVIDIA Blackwell vào Trung Quốc.",
+    "lang": "vi",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [],
+    "clusterId": "d28330fe8046"
+  },
+  {
+    "id": "34d45b64f929",
+    "title": "VNPT ra mắt AI Laptop do kỹ sư Việt phát triển: Xử lý dữ liệu ngay trên máy, đi máy bay hay mất mạng vẫn dùng được AI",
+    "url": "https://genk.vn/vnpt-ra-mat-ai-laptop-do-ky-su-viet-phat-trien-xu-ly-du-lieu-ngay-tren-may-di-may-bay-hay-mat-mang-van-dung-duoc-ai-16526122614574044.chn",
+    "source": "genk-ai",
+    "sourceName": "Genk AI",
+    "sourceTier": "press",
+    "attribution": "Theo Genk.vn",
+    "publishedAt": "2026-12-26T07:57:00.000Z",
+    "fetchedAt": "2026-12-26T13:06:59.963Z",
+    "excerpt": "Không còn phụ thuộc Internet hay đám mây, VNPT vừa ra mắt mẫu AI Laptop do kỹ sư Việt tự chủ từ phần cứng đến ứng dụng. Nhờ xử lý dữ liệu trực tiếp trên máy, người dùng vẫn vận hành mượt mà các tính…",
+    "lang": "vi",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [
+      "model-moi"
+    ],
+    "clusterId": "34d45b64f929"
+  },
+  {
     "id": "9fa28a918b00",
     "title": "Lập trình viên đưa AI vào máy tính Casio, nhưng chatbot chỉ biết chửi người dùng và từ chối giải toán",
     "url": "https://genk.vn/lap-trinh-vien-dua-ai-vao-may-tinh-casio-nhung-chatbot-chi-biet-chui-nguoi-dung-va-tu-choi-giai-toan-165261225174745186.chn",
@@ -77,6 +119,24 @@
     ],
     "topics": [],
     "clusterId": "e06f5204c3ed"
+  },
+  {
+    "id": "f620fcba7fd7",
+    "title": "I Built a Ruby Compiler",
+    "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-25T20:05:39.000Z",
+    "fetchedAt": "2026-12-26T13:06:59.963Z",
+    "excerpt": "166 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "lap-trinh",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "f620fcba7fd7"
   },
   {
     "id": "ed76c0b96ecd",
