@@ -56,6 +56,26 @@
     "clusterId": "a9af9ae6594c"
   },
   {
+    "id": "45ae5d725954",
+    "title": "London's facial recognition cameras blur the lines between security and privacy",
+    "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-26T11:10:31.000Z",
+    "fetchedAt": "2026-12-27T05:48:13.122Z",
+    "excerpt": "153 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": null,
+    "extraCategories": [],
+    "companies": [],
+    "topics": [
+      "chinh-sach"
+    ],
+    "clusterId": "45ae5d725954"
+  },
+  {
     "id": "d28330fe8046",
     "title": "Loạt thủ đoạn liều lĩnh để tuồn chip NVIDIA vào Trung Quốc: Từ đóng giả làm rác thải, đến định đốt cả trung tâm dữ liệu",
     "url": "https://genk.vn/loat-thu-doan-lieu-linh-de-tuon-chip-nvidia-vao-trung-quoc-tu-dong-gia-lam-rac-thai-den-dinh-dot-ca-trung-tam-du-lieu-165261226154950455.chn",
@@ -231,6 +251,24 @@
     ],
     "topics": [],
     "clusterId": "ed76c0b96ecd"
+  },
+  {
+    "id": "8ce81b11be1a",
+    "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+    "url": "https://github.com/bazelbuild/bazel/issues/32824",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-25T19:02:26.000Z",
+    "fetchedAt": "2026-12-27T05:48:13.122Z",
+    "excerpt": "168 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "lap-trinh",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "8ce81b11be1a"
   },
   {
     "id": "576d73184ea2",
