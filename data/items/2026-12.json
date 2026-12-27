@@ -1,5 +1,121 @@
 [
   {
+    "id": "d8e8d9067c21",
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "source": "techcrunch-ai",
+    "sourceName": "TechCrunch AI",
+    "sourceTier": "press",
+    "publishedAt": "2026-12-27T22:15:00.000Z",
+    "fetchedAt": "2026-12-27T22:18:27.539Z",
+    "excerpt": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "d8e8d9067c21"
+  },
+  {
+    "id": "ee7dbe586347",
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "source": "techcrunch-ai",
+    "sourceName": "TechCrunch AI",
+    "sourceTier": "press",
+    "publishedAt": "2026-12-27T19:32:22.000Z",
+    "fetchedAt": "2026-12-27T22:18:27.539Z",
+    "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "google"
+    ],
+    "topics": [
+      "chinh-sach"
+    ],
+    "clusterId": "ee7dbe586347"
+  },
+  {
+    "id": "1048b4170192",
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "source": "techcrunch-ai",
+    "sourceName": "TechCrunch AI",
+    "sourceTier": "press",
+    "publishedAt": "2026-12-27T17:00:00.000Z",
+    "fetchedAt": "2026-12-27T22:18:27.539Z",
+    "excerpt": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "1048b4170192"
+  },
+  {
+    "id": "0f1ee0be9447",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "source": "google-deepmind",
+    "sourceName": "Google DeepMind",
+    "sourceTier": "official",
+    "publishedAt": "2026-12-27T14:50:31.000Z",
+    "fetchedAt": "2026-12-27T22:18:27.539Z",
+    "excerpt": "",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "google"
+    ],
+    "topics": [],
+    "clusterId": "0f1ee0be9447"
+  },
+  {
+    "id": "2439b5d51133",
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-27T13:29:24.000Z",
+    "fetchedAt": "2026-12-27T22:18:27.539Z",
+    "excerpt": "308 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [],
+    "clusterId": "2439b5d51133"
+  },
+  {
+    "id": "53fdb9ebe7e8",
+    "title": "Asahi Linux Progress Linux 7.4",
+    "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-27T10:13:54.000Z",
+    "fetchedAt": "2026-12-27T22:18:27.539Z",
+    "excerpt": "413 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "lap-trinh",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "53fdb9ebe7e8"
+  },
+  {
     "id": "d7bbb5154d79",
     "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
     "url": "https://www.nippon.com/en/articles/-/58275",
@@ -41,6 +157,44 @@
       "model-moi"
     ],
     "clusterId": "4748a65fb1f3"
+  },
+  {
+    "id": "c15c34ef0fca",
+    "title": "Dither is a programming language for creative coding",
+    "url": "https://dither-lang.netlify.app/",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-27T03:57:34.000Z",
+    "fetchedAt": "2026-12-27T22:18:27.539Z",
+    "excerpt": "182 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "lap-trinh",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "c15c34ef0fca"
+  },
+  {
+    "id": "6e499354eb9d",
+    "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+    "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-27T03:47:52.000Z",
+    "fetchedAt": "2026-12-27T22:18:27.539Z",
+    "excerpt": "209 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": null,
+    "extraCategories": [],
+    "companies": [
+      "meta"
+    ],
+    "topics": [],
+    "clusterId": "6e499354eb9d"
   },
   {
     "id": "91b43cc492d4",
