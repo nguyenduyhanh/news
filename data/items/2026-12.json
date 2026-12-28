@@ -1,5 +1,151 @@
 [
   {
+    "id": "65dcba4fde2b",
+    "title": "2026, một năm AI dội bom làng game",
+    "url": "https://genk.vn/2026-mot-nam-ai-doi-bom-lang-game-165261228114812087.chn",
+    "source": "genk-ai",
+    "sourceName": "Genk AI",
+    "sourceTier": "press",
+    "attribution": "Theo Genk.vn",
+    "publishedAt": "2026-12-28T06:33:00.000Z",
+    "fetchedAt": "2026-12-28T06:39:32.980Z",
+    "excerpt": "Chưa bao giờ việc làm ra một trò chơi lại dễ đến thế. Và với một số người, chưa bao giờ việc tiếp tục làm game lại khó khăn đến vậy.",
+    "lang": "vi",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "65dcba4fde2b"
+  },
+  {
+    "id": "b8a71eead0c4",
+    "title": "Antigravity của Google có thể chạy xuyên đêm kể cả khi tắt máy, nhưng vẫn lỗi thời so với thị trường",
+    "url": "https://genk.vn/antigravity-cua-google-co-the-chay-xuyen-dem-ke-ca-khi-tat-may-nhung-van-loi-thoi-so-voi-thi-truong-165261228092428728.chn",
+    "source": "genk-ai",
+    "sourceName": "Genk AI",
+    "sourceTier": "press",
+    "attribution": "Theo Genk.vn",
+    "publishedAt": "2026-12-28T02:34:00.000Z",
+    "fetchedAt": "2026-12-28T06:39:32.980Z",
+    "excerpt": "Phiên bản mới của ứng dụng Google Antigravity vừa cho người dùng miễn phí giao việc cho AI chạy từ xa trên đám mây và điều khiển bằng điện thoại, đánh dấu nỗ lực đuổi kịp OpenAI cùng Anthropic vốn đã…",
+    "lang": "vi",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic",
+      "openai",
+      "google"
+    ],
+    "topics": [
+      "model-moi"
+    ],
+    "clusterId": "b8a71eead0c4"
+  },
+  {
+    "id": "5837efec41d7",
+    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-28T02:32:15.000Z",
+    "fetchedAt": "2026-12-28T06:39:32.980Z",
+    "excerpt": "865 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic"
+    ],
+    "topics": [],
+    "clusterId": "5837efec41d7"
+  },
+  {
+    "id": "29c10d999d9f",
+    "title": "Google phải xin lỗi sau khi vội xóa bài viết 'lỡ miệng' thừa nhận tìm kiếm AI làm tụt khách vào web",
+    "url": "https://genk.vn/google-phai-xin-loi-sau-khi-voi-xoa-bai-viet-lo-mieng-thua-nhan-tim-kiem-ai-lam-tut-khach-vao-web-165261228081522107.chn",
+    "source": "genk-ai",
+    "sourceName": "Genk AI",
+    "sourceTier": "press",
+    "attribution": "Theo Genk.vn",
+    "publishedAt": "2026-12-28T01:34:00.000Z",
+    "fetchedAt": "2026-12-28T06:39:32.980Z",
+    "excerpt": "Một bài đăng tiếp thị trên blog Google Cloud vừa vô tình khẳng định lượng người bấm vào trang web gốc đang giảm mạnh vì tìm kiếm AI, đi ngược hoàn toàn tuyên bố lâu nay của bộ phận Google Search và…",
+    "lang": "vi",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "google"
+    ],
+    "topics": [],
+    "clusterId": "29c10d999d9f"
+  },
+  {
+    "id": "d613bab7af7a",
+    "title": "CEO Microsoft ví các hãng AI bán gói bảo mật như những kẻ \"vừa đá bóng vừa thổi còi\"",
+    "url": "https://genk.vn/ceo-microsoft-vi-cac-hang-ai-ban-goi-bao-mat-nhu-nhung-ke-vua-da-bong-vua-thoi-coi-165261228075149732.chn",
+    "source": "genk-ai",
+    "sourceName": "Genk AI",
+    "sourceTier": "press",
+    "attribution": "Theo Genk.vn",
+    "publishedAt": "2026-12-28T01:20:00.000Z",
+    "fetchedAt": "2026-12-28T06:39:32.980Z",
+    "excerpt": "Người đứng đầu tập đoàn phần mềm Microsoft vừa lên tiếng chỉ trích gay gắt các phòng thí nghiệm AI đang tiếp sức cho làn sóng tấn công mạng rồi quay sang thu tiền phòng thủ, cảnh báo cả thế giới có…",
+    "lang": "vi",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "microsoft"
+    ],
+    "topics": [
+      "chinh-sach"
+    ],
+    "clusterId": "d613bab7af7a"
+  },
+  {
+    "id": "9622b49c6e40",
+    "title": "M4 Max on Linux: up to 2.8× the battery life",
+    "url": "https://axxzywastaken.github.io/aurora-feed/",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-28T00:56:44.000Z",
+    "fetchedAt": "2026-12-28T06:39:32.980Z",
+    "excerpt": "367 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "lap-trinh",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "9622b49c6e40"
+  },
+  {
+    "id": "594b78570a58",
+    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-27T23:05:55.000Z",
+    "fetchedAt": "2026-12-28T06:39:32.980Z",
+    "excerpt": "233 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic"
+    ],
+    "topics": [],
+    "clusterId": "594b78570a58"
+  },
+  {
     "id": "d8e8d9067c21",
     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
@@ -38,6 +184,24 @@
       "chinh-sach"
     ],
     "clusterId": "ee7dbe586347"
+  },
+  {
+    "id": "308ef73869ab",
+    "title": "AI debt insurance cost surges to record level",
+    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-27T19:28:49.000Z",
+    "fetchedAt": "2026-12-28T06:39:32.980Z",
+    "excerpt": "214 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "308ef73869ab"
   },
   {
     "id": "1048b4170192",
