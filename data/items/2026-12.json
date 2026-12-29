@@ -1,5 +1,124 @@
 [
   {
+    "id": "93f2632c36eb",
+    "title": "Every \"rogue AI\" incident was prompted to go rogue",
+    "url": "https://emeraldbook.org/news/dec-2526-2/",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-29T04:13:21.000Z",
+    "fetchedAt": "2026-12-29T07:11:07.042Z",
+    "excerpt": "240 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "93f2632c36eb"
+  },
+  {
+    "id": "7f76dab6a009",
+    "title": "2026: Bắt đầu bước ra ngoài màn hình chat, AI làm chấn động thế giới con người",
+    "url": "https://genk.vn/2026-bat-dau-buoc-ra-ngoai-man-hinh-chat-ai-lam-chan-dong-the-gioi-con-nguoi-1652612290954522.chn",
+    "source": "genk-ai",
+    "sourceName": "Genk AI",
+    "sourceTier": "press",
+    "attribution": "Theo Genk.vn",
+    "publishedAt": "2026-12-29T02:54:00.000Z",
+    "fetchedAt": "2026-12-29T07:11:07.042Z",
+    "excerpt": "Năm 2026 chứng kiến AI bước ra khỏi khung màn hình chat và làm thay đổi hoàn toàn cách con người làm việc, giải trí cũng như cả nghiên cứu khoa học.",
+    "lang": "vi",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [
+      "nghien-cuu"
+    ],
+    "clusterId": "7f76dab6a009"
+  },
+  {
+    "id": "15f27a60b3eb",
+    "title": "Nhật Bản chọn từ lóng chỉ người mất việc vì AI làm từ của năm 2026",
+    "url": "https://genk.vn/nhat-ban-chon-tu-long-chi-nguoi-mat-viec-vi-ai-lam-tu-cua-nam-2026-165261228190401832.chn",
+    "source": "genk-ai",
+    "sourceName": "Genk AI",
+    "sourceTier": "press",
+    "attribution": "Theo Genk.vn",
+    "publishedAt": "2026-12-29T02:03:00.000Z",
+    "fetchedAt": "2026-12-29T07:11:07.042Z",
+    "excerpt": "“Gyurareru” trở thành từ của năm 2026 tại Nhật Bản, phản ánh nỗi lo ngày càng lớn về việc trí tuệ nhân tạo có thể khiến con người mất việc và trở nên lỗi thời.",
+    "lang": "vi",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "15f27a60b3eb"
+  },
+  {
+    "id": "2209757dc42d",
+    "title": "AI Agent vét sạch ví nạn nhân rồi hỏi có nên trả lại không, tin tặc nổi cáu vì sợ bị lộ",
+    "url": "https://genk.vn/ai-agent-vet-sach-vi-nan-nhan-roi-hoi-co-nen-tra-lai-khong-tin-tac-noi-cau-vi-so-bi-lo-165261229072330194.chn",
+    "source": "genk-ai",
+    "sourceName": "Genk AI",
+    "sourceTier": "press",
+    "attribution": "Theo Genk.vn",
+    "publishedAt": "2026-12-29T01:20:00.000Z",
+    "fetchedAt": "2026-12-29T07:11:07.042Z",
+    "excerpt": "Microsoft tìm thấy hàng trăm máy chủ mà tin tặc để lộ trên mạng, bên trong là những đoạn chat y như chuyện công sở. Sếp giao việc mơ hồ, nhân viên AI làm quá tay rồi báo cáo láo.",
+    "lang": "vi",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "microsoft"
+    ],
+    "topics": [],
+    "clusterId": "2209757dc42d"
+  },
+  {
+    "id": "02098b1a61cb",
+    "title": "Removing a fraud prevention test from Claude",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-29T01:18:53.000Z",
+    "fetchedAt": "2026-12-29T07:11:07.042Z",
+    "excerpt": "400 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic"
+    ],
+    "topics": [],
+    "clusterId": "02098b1a61cb"
+  },
+  {
+    "id": "c9f18b4d6afc",
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "source": "techcrunch-ai",
+    "sourceName": "TechCrunch AI",
+    "sourceTier": "press",
+    "publishedAt": "2026-12-28T22:30:28.000Z",
+    "fetchedAt": "2026-12-29T07:11:07.042Z",
+    "excerpt": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [
+      "chinh-sach"
+    ],
+    "clusterId": "c9f18b4d6afc"
+  },
+  {
     "id": "0b23b08d87a7",
     "title": "Can a word-guessing game keep AI under control?",
     "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
@@ -16,6 +135,26 @@
     "companies": [],
     "topics": [],
     "clusterId": "0b23b08d87a7"
+  },
+  {
+    "id": "92c771ae9b48",
+    "title": "Fraude – Anthropic Wall of Shame",
+    "url": "https://edison-land.github.io/fraude/?lang=en",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-28T20:39:57.000Z",
+    "fetchedAt": "2026-12-29T07:11:07.042Z",
+    "excerpt": "481 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic"
+    ],
+    "topics": [],
+    "clusterId": "92c771ae9b48"
   },
   {
     "id": "6d30b833ec75",
