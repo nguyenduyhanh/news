@@ -1,5 +1,225 @@
 [
   {
+    "id": "316265e313d8",
+    "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+    "url": "https://osano.ai/words/anthropic-is-evil",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-29T18:35:08.000Z",
+    "fetchedAt": "2026-12-29T19:59:15.482Z",
+    "excerpt": "205 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic"
+    ],
+    "topics": [],
+    "clusterId": "316265e313d8"
+  },
+  {
+    "id": "55697b2014a8",
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "source": "techcrunch-ai",
+    "sourceName": "TechCrunch AI",
+    "sourceTier": "press",
+    "publishedAt": "2026-12-29T16:05:00.000Z",
+    "fetchedAt": "2026-12-29T19:59:15.482Z",
+    "excerpt": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "nvidia"
+    ],
+    "topics": [],
+    "clusterId": "55697b2014a8"
+  },
+  {
+    "id": "ba1488b8e819",
+    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "url": "https://github.com/simeronAI/marlin",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-29T15:45:09.000Z",
+    "fetchedAt": "2026-12-29T19:59:15.482Z",
+    "excerpt": "308 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "mistral"
+    ],
+    "topics": [],
+    "clusterId": "ba1488b8e819"
+  },
+  {
+    "id": "6f15d55e0362",
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "source": "techcrunch-ai",
+    "sourceName": "TechCrunch AI",
+    "sourceTier": "press",
+    "publishedAt": "2026-12-29T15:45:00.000Z",
+    "fetchedAt": "2026-12-29T19:59:15.482Z",
+    "excerpt": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors…",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "6f15d55e0362"
+  },
+  {
+    "id": "616dace46c4c",
+    "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+    "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-29T15:20:13.000Z",
+    "fetchedAt": "2026-12-29T19:59:15.482Z",
+    "excerpt": "211 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "lap-trinh",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [
+      "cong-cu-dev"
+    ],
+    "clusterId": "616dace46c4c"
+  },
+  {
+    "id": "b32dc927a78c",
+    "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-29T15:18:47.000Z",
+    "fetchedAt": "2026-12-29T19:59:15.482Z",
+    "excerpt": "152 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic"
+    ],
+    "topics": [],
+    "clusterId": "b32dc927a78c"
+  },
+  {
+    "id": "135cd9df67c8",
+    "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+    "url": "https://kantiai.com/",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-29T14:34:56.000Z",
+    "fetchedAt": "2026-12-29T19:59:15.482Z",
+    "excerpt": "178 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "lap-trinh",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [
+      "cong-cu-dev"
+    ],
+    "clusterId": "135cd9df67c8"
+  },
+  {
+    "id": "267d9a2dafc2",
+    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-29T14:26:54.000Z",
+    "fetchedAt": "2026-12-29T19:59:15.482Z",
+    "excerpt": "733 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic"
+    ],
+    "topics": [],
+    "clusterId": "267d9a2dafc2"
+  },
+  {
+    "id": "275a1740d585",
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-29T11:37:46.000Z",
+    "fetchedAt": "2026-12-29T19:59:15.482Z",
+    "excerpt": "612 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [
+      "chinh-sach"
+    ],
+    "clusterId": "275a1740d585"
+  },
+  {
+    "id": "6f243d75f71e",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-29T11:12:53.000Z",
+    "fetchedAt": "2026-12-29T19:59:15.482Z",
+    "excerpt": "553 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic"
+    ],
+    "topics": [
+      "san-pham"
+    ],
+    "clusterId": "6f243d75f71e"
+  },
+  {
+    "id": "a7b7571bad22",
+    "title": "Anthropic has lost the plot",
+    "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-29T10:49:54.000Z",
+    "fetchedAt": "2026-12-29T19:59:15.482Z",
+    "excerpt": "163 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic"
+    ],
+    "topics": [],
+    "clusterId": "a7b7571bad22"
+  },
+  {
     "id": "93f2632c36eb",
     "title": "Every \"rogue AI\" incident was prompted to go rogue",
     "url": "https://emeraldbook.org/news/dec-2526-2/",
@@ -672,6 +892,24 @@
     ],
     "topics": [],
     "clusterId": "6e499354eb9d"
+  },
+  {
+    "id": "dd9f3da5a0ee",
+    "title": "Lockfree Programming: A Mental Model",
+    "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-27T02:22:32.000Z",
+    "fetchedAt": "2026-12-29T19:59:15.482Z",
+    "excerpt": "212 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "lap-trinh",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "dd9f3da5a0ee"
   },
   {
     "id": "91b43cc492d4",
