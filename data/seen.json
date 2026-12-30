@@ -322,7 +322,15 @@
     "https://reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
     "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
     "https://xorvoid.com/lockfree_programming_a_mental_model.html",
-    "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot"
+    "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+    "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+    "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+    "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+    "https://genk.vn/google-bi-danh-cap-ngay-trong-dem-giang-sinh-165261230003209568.chn",
+    "https://genk.vn/chatgpt-gemini-va-claude-bi-canh-bao-vi-san-sang-thay-doi-ca-loi-khuyen-y-te-khan-cap-165261230071732369.chn",
+    "https://openwall.com/lists/oss-security/2026/12/29/9",
+    "https://pentester.ca/blog/troomi",
+    "https://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html"
   ],
   "titles": [
     "joint statement from anthropic and openai on recent advances in cryptography",
@@ -647,6 +655,14 @@
     "what is glistening summit evidence of more fingerprinting inside claude",
     "be careful you cannot trust vibe coded projects even if they are open source",
     "lockfree programming a mental model",
-    "anthropic has lost the plot"
+    "anthropic has lost the plot",
+    "meta has been selling a sunny story about ai but in private its chief ai officer painted a different picture",
+    "we dug we pestered we published our favorite scoops of 2026",
+    "xpeng ceo says humanoid robots could become more profitable than its cars",
+    "google bị đánh cắp ngay trong đêm giáng sinh",
+    "chatgpt gemini và claude bị cảnh báo vì sẵn sàng thay đổi cả lời khuyên y tế khẩn cấp",
+    "confusedtcp linux remote kernel memory corruption on default configuration",
+    "troomi military grade security for kids zero grade security in practice",
+    "chatgpt is not your friend"
   ]
 }
