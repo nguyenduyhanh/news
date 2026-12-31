@@ -1,5 +1,232 @@
 [
   {
+    "id": "c0d9030908fd",
+    "title": "AI is coming up with math that even experts find strange",
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "source": "techcrunch-ai",
+    "sourceName": "TechCrunch AI",
+    "sourceTier": "press",
+    "publishedAt": "2026-12-31T19:27:58.000Z",
+    "fetchedAt": "2026-12-31T19:52:56.611Z",
+    "excerpt": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "c0d9030908fd"
+  },
+  {
+    "id": "d4ba8511066d",
+    "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+    "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-31T19:00:34.000Z",
+    "fetchedAt": "2026-12-31T19:52:56.611Z",
+    "excerpt": "204 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic"
+    ],
+    "topics": [],
+    "clusterId": "d4ba8511066d"
+  },
+  {
+    "id": "41d836294ae9",
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "source": "techcrunch-ai",
+    "sourceName": "TechCrunch AI",
+    "sourceTier": "press",
+    "publishedAt": "2026-12-31T18:30:00.000Z",
+    "fetchedAt": "2026-12-31T19:52:56.611Z",
+    "excerpt": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "openai",
+      "apple"
+    ],
+    "topics": [
+      "model-moi",
+      "san-pham"
+    ],
+    "clusterId": "41d836294ae9"
+  },
+  {
+    "id": "30ad3e9051d1",
+    "title": "Claude Sift Beacon Evidence",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-31T16:22:24.000Z",
+    "fetchedAt": "2026-12-31T19:52:56.611Z",
+    "excerpt": "224 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic"
+    ],
+    "topics": [],
+    "clusterId": "30ad3e9051d1"
+  },
+  {
+    "id": "c0031e9907d3",
+    "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+    "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-31T15:09:24.000Z",
+    "fetchedAt": "2026-12-31T19:52:56.611Z",
+    "excerpt": "210 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic",
+      "openai"
+    ],
+    "topics": [],
+    "clusterId": "c0031e9907d3"
+  },
+  {
+    "id": "4ec137916908",
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-31T15:01:25.000Z",
+    "fetchedAt": "2026-12-31T19:52:56.611Z",
+    "excerpt": "1048 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "openai"
+    ],
+    "topics": [],
+    "clusterId": "4ec137916908"
+  },
+  {
+    "id": "7d747892f22d",
+    "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+    "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-31T14:48:13.000Z",
+    "fetchedAt": "2026-12-31T19:52:56.611Z",
+    "excerpt": "289 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": null,
+    "extraCategories": [],
+    "companies": [],
+    "topics": [
+      "chinh-sach"
+    ],
+    "clusterId": "7d747892f22d"
+  },
+  {
+    "id": "59a42502f575",
+    "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+    "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-31T09:16:33.000Z",
+    "fetchedAt": "2026-12-31T19:52:56.611Z",
+    "excerpt": "458 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "59a42502f575"
+  },
+  {
+    "id": "07b2c010eed6",
+    "title": "2026 và cái giá đắt đỏ của hai chữ “miễn phí”",
+    "url": "https://genk.vn/2026-va-cai-gia-dat-do-cua-hai-chu-mien-phi-1652612311435412.chn",
+    "source": "genk-ai",
+    "sourceName": "Genk AI",
+    "sourceTier": "press",
+    "attribution": "Theo Genk.vn",
+    "publishedAt": "2026-12-31T08:06:00.000Z",
+    "fetchedAt": "2026-12-31T19:52:56.611Z",
+    "excerpt": "Chẳng đăng ký ChatGPT Plus, cũng không mua gói Gemini Pro, nhưng chỉ cần đi mua một chiếc laptop, đổi điện thoại hay nâng cấp PC trong năm qua, rất có thể bạn đã góp tiền cho cuộc đua AI toàn cầu.",
+    "lang": "vi",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "openai",
+      "google"
+    ],
+    "topics": [],
+    "clusterId": "07b2c010eed6"
+  },
+  {
+    "id": "e1eae8fb4be8",
+    "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+    "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-31T07:49:12.000Z",
+    "fetchedAt": "2026-12-31T19:52:56.611Z",
+    "excerpt": "233 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "lap-trinh",
+    "extraCategories": [],
+    "companies": [
+      "google"
+    ],
+    "topics": [
+      "cong-cu-dev"
+    ],
+    "clusterId": "e1eae8fb4be8"
+  },
+  {
+    "id": "a1e575670c27",
+    "title": "SpaceX bị tố lén dùng Claude dạy Grok suốt hơn một năm, Elon Musk đáp trả",
+    "url": "https://genk.vn/spacex-bi-to-len-dung-claude-day-grok-suot-hon-mot-nam-elon-musk-dap-tra-16526123114183817.chn",
+    "source": "genk-ai",
+    "sourceName": "Genk AI",
+    "sourceTier": "press",
+    "attribution": "Theo Genk.vn",
+    "publishedAt": "2026-12-31T07:29:00.000Z",
+    "fetchedAt": "2026-12-31T19:52:56.611Z",
+    "excerpt": "Kỹ sư SpaceX được cho là liên tục tìm đường vòng mỗi khi bị Anthropic chặn, trong lúc hai công ty vẫn có hợp đồng thuê hạ tầng trị giá hàng triệu tỷ đồng.",
+    "lang": "vi",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic",
+      "xai"
+    ],
+    "topics": [],
+    "clusterId": "a1e575670c27"
+  },
+  {
     "id": "dd12318f039a",
     "title": "Dario Amodei: Người bảo vệ nhân loại hay kẻ muốn kiểm soát AI?",
     "url": "https://genk.vn/dario-amodei-nguoi-bao-ve-nhan-loai-hay-ke-muon-kiem-soat-ai-165261231105210522.chn",
@@ -322,6 +549,24 @@
     ],
     "topics": [],
     "clusterId": "674dbfc108e9"
+  },
+  {
+    "id": "5ad9c8e16bd3",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "source": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "sourceTier": "official",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "fetchedAt": "2026-12-31T19:52:56.611Z",
+    "excerpt": "",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "5ad9c8e16bd3"
   },
   {
     "id": "9344b62c8f33",
