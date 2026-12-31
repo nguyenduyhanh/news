@@ -1,5 +1,87 @@
 [
   {
+    "id": "dd12318f039a",
+    "title": "Dario Amodei: Người bảo vệ nhân loại hay kẻ muốn kiểm soát AI?",
+    "url": "https://genk.vn/dario-amodei-nguoi-bao-ve-nhan-loai-hay-ke-muon-kiem-soat-ai-165261231105210522.chn",
+    "source": "genk-ai",
+    "sourceName": "Genk AI",
+    "sourceTier": "press",
+    "attribution": "Theo Genk.vn",
+    "publishedAt": "2026-12-31T05:51:00.000Z",
+    "fetchedAt": "2026-12-31T06:25:29.552Z",
+    "excerpt": "Từng thành lập Anthropic để bảo vệ nhân loại trước những rủi ro của AI, Dario Amodei giờ đây lại gây tranh cãi bởi cách công ty kiểm soát công nghệ, hạn chế nghiên cứu và định hình tương lai trí tuệ…",
+    "lang": "vi",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic"
+    ],
+    "topics": [
+      "nghien-cuu"
+    ],
+    "clusterId": "dd12318f039a"
+  },
+  {
+    "id": "c9994b9250a6",
+    "title": "Request Your Claude Data",
+    "url": "https://declauding.org/",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-31T04:22:03.000Z",
+    "fetchedAt": "2026-12-31T06:25:29.552Z",
+    "excerpt": "174 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic"
+    ],
+    "topics": [],
+    "clusterId": "c9994b9250a6"
+  },
+  {
+    "id": "e4e11f8ec504",
+    "title": "YouTuber Nhật Bản giao cả kênh cho 7 AI Agent tự làm, mang về 180.000 USD mỗi tháng: AI đang thay đổi cách sản xuất nội dung như thế nào?",
+    "url": "https://genk.vn/youtuber-nhat-ban-giao-ca-kenh-cho-7-ai-agent-tu-lam-mang-ve-180000-usd-moi-thang-ai-dang-thay-doi-cach-san-xuat-noi-dung-nhu-the-nao-165261231072107231.chn",
+    "source": "genk-ai",
+    "sourceName": "Genk AI",
+    "sourceTier": "press",
+    "attribution": "Theo Genk.vn",
+    "publishedAt": "2026-12-31T01:45:00.000Z",
+    "fetchedAt": "2026-12-31T06:25:29.552Z",
+    "excerpt": "Từ săn xu hướng, viết kịch bản, dựng phim đến thiết kế hình đại diện và tối ưu SEO, mọi khâu từng đòi hỏi cả một ê kíp giờ có thể gom về một cho dây chuyền AI agent tự động làm việc. Câu chuyện đang…",
+    "lang": "vi",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "e4e11f8ec504"
+  },
+  {
+    "id": "c6b54fbaf2c4",
+    "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-31T01:14:32.000Z",
+    "fetchedAt": "2026-12-31T06:25:29.552Z",
+    "excerpt": "383 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic"
+    ],
+    "topics": [],
+    "clusterId": "c6b54fbaf2c4"
+  },
+  {
     "id": "5c9ffc764b57",
     "title": "The Trump Administration doesn't have a science policy; it has four",
     "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
