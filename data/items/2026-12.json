@@ -1,5 +1,43 @@
 [
   {
+    "id": "6a1ecda269e9",
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-31T22:05:10.000Z",
+    "fetchedAt": "2027-01-01T06:58:34.944Z",
+    "excerpt": "177 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "6a1ecda269e9"
+  },
+  {
+    "id": "bf63ea3e0bc6",
+    "title": "Grok 5",
+    "url": "https://spacexsi.com/news/grok-5",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-31T20:43:39.000Z",
+    "fetchedAt": "2027-01-01T06:58:34.944Z",
+    "excerpt": "897 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "xai"
+    ],
+    "topics": [],
+    "clusterId": "bf63ea3e0bc6"
+  },
+  {
     "id": "c0d9030908fd",
     "title": "AI is coming up with math that even experts find strange",
     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
@@ -141,6 +179,24 @@
       "chinh-sach"
     ],
     "clusterId": "7d747892f22d"
+  },
+  {
+    "id": "32229267ad5b",
+    "title": "9,502 programming languages in one self-reproducing loop",
+    "url": "https://ghuntley.com/quine/",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-31T13:55:13.000Z",
+    "fetchedAt": "2027-01-01T06:58:34.944Z",
+    "excerpt": "169 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "lap-trinh",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "32229267ad5b"
   },
   {
     "id": "59a42502f575",
