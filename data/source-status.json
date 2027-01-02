@@ -1,44 +1,44 @@
 {
   "openai-news": {
-    "lastRun": "2027-01-01T19:53:35.840Z",
-    "lastOk": "2027-01-01T19:53:35.840Z",
+    "lastRun": "2027-01-02T06:21:01.757Z",
+    "lastOk": "2027-01-02T06:21:01.757Z",
     "lastCount": 0,
-    "emptyStreak": 21,
+    "emptyStreak": 22,
     "lastError": null
   },
   "google-deepmind": {
-    "lastRun": "2027-01-01T19:53:35.840Z",
-    "lastOk": "2027-01-01T19:53:35.840Z",
+    "lastRun": "2027-01-02T06:21:01.757Z",
+    "lastOk": "2027-01-02T06:21:01.757Z",
     "lastCount": 0,
-    "emptyStreak": 10,
+    "emptyStreak": 11,
     "lastError": null
   },
   "anthropic-news": {
-    "lastRun": "2027-01-01T19:53:35.840Z",
-    "lastOk": "2027-01-01T19:53:35.840Z",
+    "lastRun": "2027-01-02T06:21:01.757Z",
+    "lastOk": "2027-01-02T06:21:01.757Z",
     "lastCount": 0,
-    "emptyStreak": 25,
+    "emptyStreak": 26,
     "lastError": null
   },
   "huggingface-blog": {
-    "lastRun": "2027-01-01T19:53:35.840Z",
-    "lastOk": "2027-01-01T19:53:35.840Z",
+    "lastRun": "2027-01-02T06:21:01.757Z",
+    "lastOk": "2027-01-02T06:21:01.757Z",
     "lastCount": 0,
-    "emptyStreak": 2,
+    "emptyStreak": 3,
     "lastError": null
   },
   "techcrunch-ai": {
-    "lastRun": "2027-01-01T19:53:35.840Z",
-    "lastOk": "2027-01-01T19:53:35.840Z",
-    "lastCount": 1,
-    "emptyStreak": 0,
+    "lastRun": "2027-01-02T06:21:01.757Z",
+    "lastOk": "2027-01-02T06:21:01.757Z",
+    "lastCount": 0,
+    "emptyStreak": 1,
     "lastError": null
   },
   "ars-technica": {
-    "lastRun": "2027-01-01T19:53:35.840Z",
-    "lastOk": "2027-01-01T19:53:35.840Z",
-    "lastCount": 1,
-    "emptyStreak": 0,
+    "lastRun": "2027-01-02T06:21:01.757Z",
+    "lastOk": "2027-01-02T06:21:01.757Z",
+    "lastCount": 0,
+    "emptyStreak": 1,
     "lastError": null
   },
   "vnexpress-khcn": {
@@ -49,10 +49,10 @@
     "lastError": "HTTP 404 khi tải https://vnexpress.net/rss/khoa-hoc-cong-nghe.rss"
   },
   "genk-ai": {
-    "lastRun": "2027-01-01T19:53:35.840Z",
-    "lastOk": "2027-01-01T19:53:35.840Z",
+    "lastRun": "2027-01-02T06:21:01.757Z",
+    "lastOk": "2027-01-02T06:21:01.757Z",
     "lastCount": 0,
-    "emptyStreak": 1,
+    "emptyStreak": 2,
     "lastError": null
   },
   "genk-cong-nghe": {
@@ -63,9 +63,9 @@
     "lastError": "HTTP 404 khi tải https://genk.vn/rss/cong-nghe.rss"
   },
   "hacker-news": {
-    "lastRun": "2027-01-01T19:53:35.840Z",
-    "lastOk": "2027-01-01T19:53:35.840Z",
-    "lastCount": 2,
+    "lastRun": "2027-01-02T06:21:01.757Z",
+    "lastOk": "2027-01-02T06:21:01.757Z",
+    "lastCount": 4,
     "emptyStreak": 0,
     "lastError": null
   }

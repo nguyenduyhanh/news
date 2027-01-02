@@ -1,5 +1,41 @@
 [
   {
+    "id": "ca07ed9e350d",
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2027-01-02T01:14:47.000Z",
+    "fetchedAt": "2027-01-02T06:21:01.757Z",
+    "excerpt": "154 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "ca07ed9e350d"
+  },
+  {
+    "id": "16424d3f7c68",
+    "title": "Detecting speech without AI in just 18 KiB of C",
+    "url": "https://arxiv.org/abs/2612.49265",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2027-01-01T20:54:03.000Z",
+    "fetchedAt": "2027-01-02T06:21:01.757Z",
+    "excerpt": "198 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [],
+    "topics": [],
+    "clusterId": "16424d3f7c68"
+  },
+  {
     "id": "ade22c93c6bf",
     "title": "How to regain control of your feed if you’re sticking with social media",
     "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
@@ -16,6 +52,26 @@
     "companies": [],
     "topics": [],
     "clusterId": "ade22c93c6bf"
+  },
+  {
+    "id": "776a445a0991",
+    "title": "Newer Claude seems more willing to implement user tracking",
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2027-01-01T16:38:30.000Z",
+    "fetchedAt": "2027-01-02T06:21:01.757Z",
+    "excerpt": "289 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "ai",
+    "extraCategories": [],
+    "companies": [
+      "anthropic"
+    ],
+    "topics": [],
+    "clusterId": "776a445a0991"
   },
   {
     "id": "0d418c92aa20",

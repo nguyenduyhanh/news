@@ -363,7 +363,11 @@
     "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
     "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
     "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-    "https://timjansen.id/p/feed/post/21"
+    "https://timjansen.id/p/feed/post/21",
+    "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+    "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+    "https://arxiv.org/abs/2612.49265",
+    "https://lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
   ],
   "titles": [
     "joint statement from anthropic and openai on recent advances in cryptography",
@@ -729,6 +733,10 @@
     "how to regain control of your feed if you re sticking with social media",
     "physical ai s big year came with warning signs of a possible slowdown",
     "silicon valley s obsession with ai looks a lot like religion 2024",
-    "the frustrations of show hn in the ai age"
+    "the frustrations of show hn in the ai age",
+    "2026 in llms the year of tools in a loop",
+    "vim flaw allows linux macos command execution when opening files",
+    "detecting speech without ai in just 18 kib of c",
+    "newer claude seems more willing to implement user tracking"
   ]
 }

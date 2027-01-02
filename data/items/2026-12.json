@@ -1135,6 +1135,26 @@
     "clusterId": "e462367be38a"
   },
   {
+    "id": "a70cb43774e8",
+    "title": "Vim flaw allows Linux, macOS command execution when opening files",
+    "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+    "source": "hacker-news",
+    "sourceName": "Hacker News",
+    "sourceTier": "community",
+    "publishedAt": "2026-12-28T19:09:21.000Z",
+    "fetchedAt": "2027-01-02T06:21:01.757Z",
+    "excerpt": "201 điểm trên Hacker News",
+    "lang": "en",
+    "section": "cong-nghe",
+    "category": "lap-trinh",
+    "extraCategories": [],
+    "companies": [
+      "apple"
+    ],
+    "topics": [],
+    "clusterId": "a70cb43774e8"
+  },
+  {
     "id": "c31255950974",
     "title": "2026 was the year that AI changed security forever",
     "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
